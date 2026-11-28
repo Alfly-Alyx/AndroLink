@@ -4,33 +4,29 @@
   <img src="assets/AndroLink-Workstation.png" alt="Un téléphone relié à un ordinateur avec AndroLink" width="420">
 </p>
 
-**Retrouvez votre téléphone sur votre ordinateur, avec des habitudes que vous connaissez déjà.**
+**Gérez votre téléphone depuis votre PC, simplement. Sans compte, sans cloud.**
 
-AndroLink vous permet de parcourir les fichiers de votre téléphone, retrouver vos photos, gérer vos contacts et vos SMS, créer des sauvegardes et préparer un changement de téléphone, depuis une seule application.
+AndroLink vous permet de parcourir les fichiers de votre téléphone, retrouver vos photos, gérer vos contacts, vos SMS et vos MMS, sauvegarder vos données et changer de téléphone, depuis une seule application Windows. Vous n’avez aucun compte à créer, et vos données passent directement de votre téléphone à votre PC, sans serveur extérieur.
 
-C’est un projet personnel et indépendant, édité par **Alfly-Alyx**, conçu pour être accessible sans être spécialiste en informatique.
+C’est un projet personnel et indépendant, édité par **Alfly-Alyx**.
 
-[**Télécharger la dernière version**](https://github.com/Alfly-Alyx/AndroLink-public/releases/latest) · [Toutes les versions](https://github.com/Alfly-Alyx/AndroLink-public/releases) · [English](#english)
+[**Télécharger la dernière version (gratuite)**](https://github.com/Alfly-Alyx/AndroLink-public/releases/latest) · [Toutes les versions](https://github.com/Alfly-Alyx/AndroLink-public/releases) · [English](#english)
 
 [**Découvrir l’interface d’AndroLink — Windows 10 et Windows 11**](https://alfly-alyx.github.io/AndroLink-public/)
 
-## Pourquoi choisir AndroLink ?
+## Pourquoi AndroLink ?
 
-**Gérer votre téléphone, retrouver ce qui compte et préparer la suite, depuis un même endroit.** AndroLink réunit ces usages dans une application pour Windows :
+AndroLink est né d’un besoin simple : gérer son téléphone depuis son ordinateur avec un logiciel clair, fiable et agréable à utiliser, qui fonctionne avec la plupart des téléphones, sans obliger à créer un compte et sans faire transiter ses données par des serveurs extérieurs. Ne trouvant pas d’outil qui réunisse tout cela, Alfly-Alyx a créé AndroLink.
 
-- **Retrouver une photo sans connaître son nom.** Recherchez son contenu avec des mots-clés comme « chien » ou « plage ». L’analyse se fait sur votre PC, sans envoyer vos images à un service d’intelligence artificielle en ligne.
-- **Utiliser aussi AndroLink avec un Librem 5.** La prise en charge d’autres téléphones Linux est en cours de développement.
-- **Mettre de l’ordre avec le confort du PC.** Rangez vos fichiers, corrigez plusieurs contacts, fusionnez les doublons et exportez-les au format vCard ou dans un tableau Excel. L’explorateur du téléphone reprend les repères de Windows.
-- **Préparer une sauvegarde ou un changement de téléphone.** Choisissez les données compatibles à conserver, vérifiez vos sauvegardes et sélectionnez ce que vous voulez restaurer. Les données personnelles enregistrées dans les sauvegardes sont chiffrées.
-- **Utiliser vos appareils sans créer de compte AndroLink.** Le téléphone et le PC échangent directement par câble ou sur votre réseau local. Vous gardez accès à la gestion du téléphone sans Internet, une fois les composants nécessaires installés.
+Il s’adresse d’abord à celles et ceux qui ne sont pas à l’aise avec l’informatique. Il reste assez complet pour intéresser les passionnés.
 
-## Un explorateur familier pour votre téléphone
+## Trois principes
 
-L’explorateur intégré reprend les repères de l’Explorateur Windows : dossiers, barre d’adresse, retour au dossier précédent, affichage en liste ou en icônes, menus au clic droit, sélection multiple et raccourcis clavier.
+### Familier
 
-Vous parcourez les dossiers accessibles **du téléphone connecté**. Vous pouvez y ranger vos fichiers et choisir ceux que vous souhaitez copier vers l’ordinateur. Pour envoyer des fichiers dans l’autre sens, vous les sélectionnez sur le PC ou utilisez le glisser-déposer.
+Les interfaces d’AndroLink reprennent celles de votre système : vous retrouvez l’apparence de Windows 10 ou de Windows 11, selon votre ordinateur. L’explorateur du téléphone fonctionne comme l’Explorateur Windows : dossiers, barre d’adresse, retour en arrière, affichage en liste ou en icônes, clic droit, sélection multiple, glisser-déposer et raccourcis clavier. AndroLink automatise les étapes répétitives et vous guide lors de la connexion.
 
-## Vos données restent sous votre contrôle
+### Vos données restent chez vous
 
 **Votre téléphone communique directement avec votre PC**, par câble USB ou par le réseau local que vous avez autorisé. Vos fichiers, photos, contacts et SMS sont échangés entre vos deux appareils, sans passer par un serveur de transfert AndroLink.
 
@@ -41,6 +37,10 @@ Vous parcourez les dossiers accessibles **du téléphone connecté**. Vous pouve
 **La recherche photo travaille localement.** Vos images sont analysées sur le PC, sans les envoyer à une intelligence artificielle en ligne. Le catalogue qui permet de les retrouver est chiffré.
 
 **Vous décidez des accès accordés.** Le compagnon Android vous guide vers les réglages du téléphone pour retirer ses autorisations. Vous pouvez également retirer l’autorisation de connexion du PC depuis le téléphone et désactiver la recherche photo dans AndroLink. Le contrôle de l’écran avec AndroLink Remote s’effectue depuis le PC connecté.
+
+### Pour presque tous les téléphones
+
+AndroLink fonctionne avec **Android 5.0 et plus récent**, ce qui inclut de nombreux téléphones anciens. Il prend aussi en charge le **Librem 5**, un téléphone sous Linux, et la prise en charge d’autres téléphones Linux est en cours. Les **Nokia N9** et **Lumia / Windows Phone**, abandonnés par leurs fabricants, sont pris en charge de façon partielle ou expérimentale, pour que leurs propriétaires puissent continuer à les utiliser.
 
 ## Ce que vous pouvez faire avec AndroLink
 
@@ -53,7 +53,7 @@ Les fonctions disponibles dépendent du téléphone, de son système et des auto
 - Copier des fichiers entre le PC et le téléphone, avec glisser-déposer, raccourcis clavier et sélection multiple.
 - Suivre les copies, les mettre en file d’attente, les annuler et choisir quoi faire lorsqu’un fichier existe déjà.
 - Voir les miniatures et les aperçus des photos ; classer les photos et vidéos par nom, date ou type.
-- Retrouver des photos par leur contenu avec des mots-clés courants en **français et en anglais**. L’allemand et l’espagnol sont en préparation pour la version 0.8.17.
+- Retrouver des photos par leur contenu avec des mots-clés courants en **français et en anglais**.
 - Identifier l’espace occupé et nettoyer les caches accessibles, les fichiers temporaires, les corbeilles et les anciens fichiers d’installation, selon ce que le téléphone autorise.
 
 ### Contacts
@@ -65,14 +65,16 @@ Les fonctions disponibles dépendent du téléphone, de son système et des auto
 - Exporter un tableau Excel personnalisé, avec les colonnes, photos et options de présentation choisies.
 - Sauvegarder et restaurer le carnet d’adresses.
 
-### SMS et notifications
+### SMS, MMS et notifications
 
-- Lire les SMS en conversations ou en liste, rechercher un message et rédiger un SMS depuis le PC.
-- Exporter les messages en texte, sauvegarder une sélection ou des conversations entières, puis les restaurer.
-- Supprimer des SMS après confirmation et avec les autorisations demandées par Android.
+- Lire les SMS et les MMS en conversations ou en liste, avec les pièces jointes des MMS, et rechercher un message.
+- Rédiger et envoyer un SMS depuis le PC.
+- Préparer un MMS depuis le PC : AndroLink le dépose en brouillon dans la messagerie du téléphone, et vous l’envoyez depuis le téléphone.
+- Exporter les messages en texte, sauvegarder une sélection ou des conversations entières, SMS et MMS compris, puis les restaurer ou les transférer.
+- Supprimer des SMS et des MMS après confirmation et avec les autorisations demandées par Android.
 - Consulter les notifications du téléphone sur le PC et utiliser les actions compatibles proposées.
 
-Les MMS et les conversations RCS ne sont pas pris en charge. L’envoi d’un SMS utilise la carte SIM du téléphone et reste soumis à votre forfait mobile.
+Les conversations RCS ne sont pas prises en charge. L’envoi d’un SMS utilise la carte SIM du téléphone et reste soumis à votre forfait mobile.
 
 ### Applications
 
@@ -117,6 +119,22 @@ AndroLink Remote ne transmet pas le son du téléphone.
 - Choisir l’apparence disponible, la fréquence de recherche des mises à jour et retrouver une version précédente compatible.
 - Envoyer une suggestion, demander de l’aide ou signaler un problème depuis le formulaire proposé dans l’application.
 
+## Pour les utilisateurs avancés
+
+- Terminal sur les téléphones Android et Linux mobile compatibles, et outils de diagnostic disponibles.
+- Gestion des applications adaptée au système détecté sur les téléphones Linux (Librem 5).
+- Installation, activation, désactivation et désinstallation d’applications selon les possibilités du système.
+- Accès aux versions précédentes compatibles d’AndroLink.
+
+## Ce qu’AndroLink ne fait pas, pour l’instant
+
+- Les conversations RCS et les appels ne sont pas pris en charge.
+- AndroLink Remote ne transmet pas encore le son du téléphone ; c’est prévu.
+- Les iPhone et iPad ne sont pas pris en charge.
+- Des éditions pour macOS et Linux sont envisagées, mais pas encore distribuées.
+
+À savoir : sur Android, AndroLink s’appuie sur ADB, l’outil officiel d’Android pour communiquer avec un ordinateur. La première connexion demande donc d’activer le débogage USB ; AndroLink vous guide pas à pas.
+
 ## Télécharger et commencer
 
 Les versions proposées ici sont destinées à **Windows 10 et Windows 11, en 64 bits**. La version actuelle fournit un installateur qui choisit l’interface adaptée à votre Windows, ainsi que deux archives portables distinctes.
@@ -140,27 +158,29 @@ Ce dépôt public rassemble la présentation du logiciel et ses téléchargement
 
 ---
 
+---
+
 ## English
 
-### Your phone, managed from your PC
+**Manage your phone from your PC, simply. No account, no cloud.**
 
-AndroLink brings your phone’s everyday tools together on your Windows PC: files, photos, contacts, text messages, applications, backups and more. It is an independent personal project published by **Alfly-Alyx**.
+AndroLink lets you browse your phone’s files, find your photos, manage your contacts and text messages, back up your data and switch phones, all from one Windows application. There is no account to create, and your data goes directly from your phone to your PC, without any external server.
 
-Its file manager uses familiar Windows File Explorer controls to browse the storage accessible on your phone. An address bar, navigation history, search, selection, context menus and drag-and-drop help you find and organise your files using habits you already know.
+It is an independent personal project published by **Alfly-Alyx**.
 
-Available features depend on the phone, its operating system and the permissions you grant. AndroLink uses the capabilities it actually detects.
+[**Download the latest release (free)**](https://github.com/Alfly-Alyx/AndroLink-public/releases/latest) · [All releases](https://github.com/Alfly-Alyx/AndroLink-public/releases)
 
-### Why choose AndroLink?
+### Why AndroLink?
 
-**Manage your phone, find what matters and prepare your next move in one place.** AndroLink brings these tasks together in a Windows application:
+AndroLink started from a simple need: managing a phone from a computer with clear, reliable and pleasant software that works with most phones, without having to create an account and without sending personal data through external servers. Finding no tool that did all of this, Alfly-Alyx built AndroLink.
 
-- **Find a photo without knowing its filename.** Search its content with keywords such as “dog” or “beach”. Analysis runs on your PC without sending your images to an online AI service.
-- **Use AndroLink with a Librem 5 too.** Support for other Linux phones is in development.
-- **Organise things with the comfort of your PC.** Arrange files, edit several contacts, merge duplicates and export contacts as vCard files or Excel spreadsheets. The phone’s file manager uses familiar Windows controls.
-- **Prepare a backup or a phone change.** Choose the supported data to keep, check your backups and select what to restore. Personal data saved in backups is encrypted.
-- **Use your devices without creating an AndroLink account.** Your phone and PC communicate directly over a cable or your local network. Phone management remains available without Internet access once the necessary components are installed.
+It is designed first for people who are not comfortable with computers, while remaining complete enough for enthusiasts.
 
-### Your data stays under your control
+### Three principles
+
+**Familiar.** AndroLink’s interfaces follow your system: you get the look of Windows 10 or Windows 11, depending on your PC. The phone’s file manager works like Windows File Explorer, with folders, an address bar, back navigation, list or icon views, context menus, multiple selection, drag-and-drop and keyboard shortcuts. AndroLink automates repetitive steps and guides you through connecting your phone.
+
+**Your data stays with you.**
 
 **Your phone communicates directly with your PC**, over USB or an authorised local network. Files, photos, contacts and SMS messages travel between your two devices without an AndroLink transfer server.
 
@@ -172,18 +192,36 @@ Available features depend on the phone, its operating system and the permissions
 
 **You control access.** The Android companion guides you to your phone’s settings to remove its permissions. You can also remove the PC’s connection authorisation on the phone and disable photo search in AndroLink. AndroLink Remote controls the screen from the connected PC.
 
+**Almost every phone.** AndroLink works with **Android 5.0 or later**, which includes many older phones. It also supports the **Librem 5** Linux phone, and support for other Linux phones is in development. The **Nokia N9** and **Lumia / Windows Phone**, abandoned by their manufacturers, have partial or experimental support, so their owners can keep using them.
+
 ### What you can do
 
 - **Browse and organise files:** search by name, including subfolders; create folders; copy, move, rename and delete items; use drag-and-drop and familiar shortcuts; inspect properties; queue transfers, follow progress, handle existing files and cancel operations.
-- **Find photos and videos:** browse thumbnails and photo previews, sort by name, date or type, and search photo content with common French and English keywords. German and Spanish are being prepared for version 0.8.17.
+- **Find photos and videos:** browse thumbnails and photo previews, sort by name, date or type, and search photo content with common French and English keywords.
 - **Manage storage:** inspect available space and clean accessible caches, temporary files, trash and old installation files, according to the phone’s permissions.
 - **Manage contacts:** create and edit contact details and photos, change several contacts at once, detect and merge duplicates after confirmation, import and export vCard, preview Excel and CSV imports, customise Excel exports, and back up or restore contacts.
-- **Handle SMS and notifications:** read conversations or chronological lists, search and send standard SMS messages, export messages as text, back up and restore selected messages or conversations, and delete messages after confirmation. View supported notifications and use the actions offered by the phone. MMS and RCS are not supported; sending SMS uses the phone’s SIM and remains subject to your mobile plan.
+- **Handle SMS, MMS and notifications:** read SMS and MMS messages, including MMS attachments, in conversations or chronological lists; search messages; send standard SMS messages; prepare an MMS on the PC, which AndroLink places as a draft in the phone’s messaging app for you to send from the phone; export messages as text; back up, restore and transfer selected SMS and MMS messages or whole conversations; and delete messages after confirmation. View supported notifications and use the actions offered by the phone. RCS conversations are not supported; sending SMS uses the phone’s SIM and remains subject to your mobile plan.
 - **Manage applications:** view installed applications, their versions, origins and available sizes; install, enable, disable or uninstall applications where permitted; back up Android installation files and reinstall selected applications. These backups do not include an application’s private data, such as game progress or signed-in accounts. Compatible Linux phones offer application management appropriate to their system.
 - **Back up, restore and change phones:** create encrypted personal-data backups, check their integrity, preview their contents and choose what to restore. Prepare transfers of supported contacts, SMS, files, photos, videos and applications, estimate their size and duration, and see what succeeded. Account reconnection is guided without retrieving passwords. Recovery depends on both phones. Android backups exclude passwords, signed-in sessions, private application data and the Android system itself. For example, reinstalling a game does not guarantee that its progress will be restored. Android applications can be reinstalled on compatible Android phones; they are not converted into Linux applications.
 - **Use the connected phone from your PC:** view and control Android with the mouse and keyboard, including long presses; copy and paste between Android and the PC in AndroLink Remote when you choose, without automatic clipboard synchronisation; adjust supported sound volumes. AndroLink Remote does not stream audio. Experimental Chrome tab continuation lets you choose among the tabs detected on Android and open their pages in your PC browser.
 - **Understand and configure your phone:** see detected device, system, storage, memory, processor, battery and security information. Get USB and Wi-Fi help, adjust supported connection settings, view available accounts without reading passwords, and open Google Family Link or the phone’s parental-control settings, where protections are configured and enforced. Discover alternative mobile operating systems and official options for your phone. Advanced users can access a terminal on compatible Android and mobile Linux phones, along with available diagnostic tools.
 - **Adjust AndroLink and get help:** choose available appearance options and update-check frequency, access compatible previous versions, and submit a suggestion, help request or problem report through the application’s feedback form.
+
+### For advanced users
+
+- Terminal on compatible Android and mobile Linux phones, plus available diagnostic tools.
+- Application management suited to the detected system on Linux phones (Librem 5).
+- Install, enable, disable and uninstall applications where the system allows.
+- Access to compatible previous versions of AndroLink.
+
+### What AndroLink does not do yet
+
+- RCS conversations and calls are not supported.
+- AndroLink Remote does not stream the phone’s audio yet; this is planned.
+- iPhone and iPad are not supported.
+- macOS and Linux desktop editions are being considered but are not distributed yet.
+
+Good to know: on Android, AndroLink relies on ADB, Android’s official tool for communicating with a computer. The first connection therefore requires enabling USB debugging; AndroLink guides you step by step.
 
 ### Download and compatibility
 
@@ -201,17 +239,6 @@ Companions and the components supplied for supported phones are bundled with And
 
 Phone support:
 
-- **Android 5.0 or later.**
-- **Librem 5: AndroLink supports this Linux phone.**
-- **Other Linux phones:** support is in development.
-- **Lumia / Windows Phone and Nokia N9:** support remains partial or experimental.
-
-Available features vary by phone and operating system. Desktop editions for macOS and Linux are not currently distributed here. iPhone and iPad are not currently supported.
-
-Download the installer or fully extract the portable archive before starting AndroLink. Connect and unlock your phone, then follow the connection guide. Android’s first connection requires enabling USB debugging and authorising your PC on the phone.
-
-This public repository provides the product presentation and downloads. Third-party notices are included with the application.
-
 ---
 
 Une idée ou un souci ? Utilisez le formulaire proposé dans AndroLink, ou ouvrez un [ticket public](https://github.com/Alfly-Alyx/AndroLink-public/issues). N’y joignez pas de données personnelles.
@@ -221,3 +248,4 @@ Have a suggestion or a problem? Use AndroLink’s feedback form or open a [publi
 <sub>Android est une marque de Google LLC. Le robot Android est reproduit ou adapté à partir d’un travail créé et partagé par Google, selon la licence Creative Commons Attribution 3.0. AndroLink est un projet indépendant, sans affiliation ni approbation de Google LLC.
 
 Android is a trademark of Google LLC. The Android robot is reproduced or adapted from work created and shared by Google under the Creative Commons Attribution 3.0 License. AndroLink is an independent project and is not affiliated with or endorsed by Google LLC.</sub>
+
