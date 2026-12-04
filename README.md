@@ -40,7 +40,7 @@ Les interfaces d’AndroLink reprennent celles de votre système : vous retrouve
 
 ### Pour presque tous les téléphones
 
-AndroLink fonctionne avec **Android 5.0 et plus récent**, ce qui inclut de nombreux téléphones anciens. Il prend aussi en charge le **Librem 5**, un téléphone sous Linux, et la prise en charge d’autres téléphones Linux est en cours. Les **Nokia N9** et **Lumia / Windows Phone**, abandonnés par leurs fabricants, sont pris en charge de façon partielle ou expérimentale, pour que leurs propriétaires puissent continuer à les utiliser.
+AndroLink fonctionne avec **Android 5.0 et plus récent**, ce qui inclut de nombreux téléphones anciens. Il prend aussi en charge le **Librem 5**, un téléphone sous Linux, et la prise en charge d’autres téléphones Linux est en cours. Le **Nokia N9**, abandonné par son fabricant, est pris en charge de façon partielle ou expérimentale, pour que ses propriétaires puissent continuer à l’utiliser.
 
 ## Ce que vous pouvez faire avec AndroLink
 
@@ -146,7 +146,7 @@ Les téléphones pris en charge :
 - **Android 5.0 ou plus récent.**
 - **Librem 5 : AndroLink est compatible avec ce téléphone Linux.**
 - **Autres téléphones Linux :** leur prise en charge est en cours de développement.
-- **Lumia / Windows Phone et Nokia N9 :** la prise en charge reste partielle ou expérimentale.
+- **Nokia N9 :** la prise en charge reste partielle ou expérimentale.
 
 Les fonctions disponibles varient selon le téléphone et son système. Les éditions PC pour macOS et Linux ne sont pas encore distribuées ici. Les iPhone et iPad ne sont pas pris en charge actuellement.
 
@@ -155,8 +155,6 @@ Les fonctions disponibles varient selon le téléphone et son système. Les édi
 3. Branchez votre téléphone avec un câble permettant le transfert de données, déverrouillez-le et suivez l’aide affichée. Sur Android, la première connexion demande d’activer le débogage USB et d’autoriser votre PC sur le téléphone.
 
 Ce dépôt public rassemble la présentation du logiciel et ses téléchargements. Les mentions des composants tiers sont fournies avec l’application.
-
----
 
 ---
 
@@ -192,7 +190,7 @@ It is designed first for people who are not comfortable with computers, while re
 
 **You control access.** The Android companion guides you to your phone’s settings to remove its permissions. You can also remove the PC’s connection authorisation on the phone and disable photo search in AndroLink. AndroLink Remote controls the screen from the connected PC.
 
-**Almost every phone.** AndroLink works with **Android 5.0 or later**, which includes many older phones. It also supports the **Librem 5** Linux phone, and support for other Linux phones is in development. The **Nokia N9** and **Lumia / Windows Phone**, abandoned by their manufacturers, have partial or experimental support, so their owners can keep using them.
+**Almost every phone.** AndroLink works with **Android 5.0 or later**, which includes many older phones. It also supports the **Librem 5** Linux phone, and support for other Linux phones is in development. The **Nokia N9**, abandoned by its manufacturer, has partial or experimental support, so its owners can keep using it.
 
 ### What you can do
 
@@ -238,6 +236,11 @@ The current Windows release includes:
 Companions and the components supplied for supported phones are bundled with AndroLink. You do not need to find them separately.
 
 Phone support:
+
+- **Android 5.0 or later.**
+- **Librem 5: AndroLink is compatible with this Linux phone.**
+- **Other Linux phones:** support is in development.
+- **Nokia N9:** support remains partial or experimental.
 
 ---
 
