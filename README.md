@@ -1,19 +1,23 @@
-# Compléments de sources d'AndroLink 0.8.22
+# Codes sources des composants tiers d'AndroLink
 
-Cette étiquette complète `sources-0.8.22`. Elle contient le code source des composants tiers d'AndroLink 0.8.22 dont la licence n'oblige pas à le fournir : Android Debug Bridge (platform-tools) 37.0.1, .NET Runtime 10.0.11, WPF 10.0.11, Windows Forms 10.0.11, ClosedXML.Parser 2.0.0, ClosedXML 0.105.1, Community.MarcusW.VncClient 2.0.8, DocumentFormat.OpenXml.Framework 3.1.1, DocumentFormat.OpenXml 3.1.1, ExcelDataReader 3.9.0, ExcelNumberFormat 1.1.0, Microsoft.Extensions.DependencyInjection.Abstractions 10.0.2, Microsoft.Extensions.Logging.Abstractions 10.0.2, RBush.Signed 4.0.0, SSH.NET 2026.0.0, SixLabors.Fonts 1.0.0, System.Numerics.Tensors 9.0.0, Inno Setup 7.1.0. Les bibliothèques Android du compagnon (AndroidX, Kotlin, kotlinx.coroutines, JSpecify) sont dans `sources/android`, en archives de sources de Maven.
+Cette branche contient le code source des logiciels d'autres auteurs livrés avec AndroLink (installateur et archives portables). Elle n'est jamais réécrite ni supprimée. Chaque version d'AndroLink a son étiquette (tag) : les sources qui correspondent à une version se trouvent sous l'étiquette de cette version.
 
-Chaque archive vient du dépôt officiel du projet, à la version ou au commit exact indiqué dans `sources/complements-manifest.json`. Pour ADB, Google n'a pas publié d'étiquette de source pour les versions 36 et 37 : l'archive est le dernier état public du module adb d'AOSP. BouncyCastle est déjà dans `sources-0.8.22` quand cette version le contient. Le code source d'ONNX Runtime 1.29.0 n'est pas inclus : son dépôt officiel est actuellement introuvable sur GitHub.
+- `sources/` : une archive de sources par composant, rangée dans le dossier du composant.
+- `sources/redistribution-manifest.json` : pour chaque composant, sa version, sa licence, l'adresse d'origine de chaque archive, son empreinte SHA-256 et les fichiers d'AndroLink qu'elle concerne.
+- `androlink-umtp/` : les sources complètes de `androlink-mtp-worker` (uMTP-Responder modifié pour AndroLink, GPL-3.0 ou ultérieure).
+- `SHA256SUMS.txt` : l'empreinte SHA-256 de chaque fichier de cette branche.
 
-- `sources/` : une archive par composant.
-- `SHA256SUMS.txt` : l'empreinte SHA-256 de chaque fichier de cette étiquette.
+Les textes des licences et les avis restent livrés avec AndroLink (dossier `licenses`, et Paramètres › À propos › Composants tiers et licences).
 
 ---
 
-# AndroLink 0.8.22 source complements
+# Source code of AndroLink's third-party components
 
-This tag completes `sources-0.8.22`. It holds the source code of the third-party components of AndroLink 0.8.22 whose license does not require providing it: Android Debug Bridge (platform-tools) 37.0.1, .NET Runtime 10.0.11, WPF 10.0.11, Windows Forms 10.0.11, ClosedXML.Parser 2.0.0, ClosedXML 0.105.1, Community.MarcusW.VncClient 2.0.8, DocumentFormat.OpenXml.Framework 3.1.1, DocumentFormat.OpenXml 3.1.1, ExcelDataReader 3.9.0, ExcelNumberFormat 1.1.0, Microsoft.Extensions.DependencyInjection.Abstractions 10.0.2, Microsoft.Extensions.Logging.Abstractions 10.0.2, RBush.Signed 4.0.0, SSH.NET 2026.0.0, SixLabors.Fonts 1.0.0, System.Numerics.Tensors 9.0.0, Inno Setup 7.1.0. The companion's Android libraries (AndroidX, Kotlin, kotlinx.coroutines, JSpecify) are in `sources/android`, as Maven source archives.
+This branch contains the source code of the software by other authors shipped with AndroLink (installer and portable archives). It is never rewritten or deleted. Each AndroLink version has its own tag: the sources that match a version are under the tag of that version.
 
-Each archive comes from the project's official repository, at the exact version or commit given in `sources/complements-manifest.json`. For ADB, Google has published no source tag for versions 36 and 37: the archive is the last public state of the AOSP adb module. BouncyCastle is already in `sources-0.8.22` when this version contains it. The source code of ONNX Runtime 1.29.0 is not included: its official repository cannot currently be found on GitHub.
+- `sources/`: one source archive per component, in the component's folder.
+- `sources/redistribution-manifest.json`: for each component, its version, its license, the original address of each archive, its SHA-256 and the AndroLink files it covers.
+- `androlink-umtp/`: the complete source of `androlink-mtp-worker` (uMTP-Responder modified for AndroLink, GPL-3.0-or-later).
+- `SHA256SUMS.txt`: the SHA-256 of every file of this branch.
 
-- `sources/`: one archive per component.
-- `SHA256SUMS.txt`: the SHA-256 of every file of this tag.
+The license texts and notices are still shipped with AndroLink (`licenses` folder, and Paramètres › À propos › Composants tiers et licences).
