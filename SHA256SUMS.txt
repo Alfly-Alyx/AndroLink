@@ -1,6 +1,6 @@
 cbe212b02faf8c6eed5b6d55ef8a6e363aaab83f15112e960701a9c3df813686  sources/dav1d/dav1d-1.5.3.tar.gz
 464beb5e7bf0c311e68b45ae2f04e9cc2af88851abb4082231742a74d97b524c  sources/ffmpeg/ffmpeg-8.1.2.tar.xz
 2ae28adb0bb9558c86135c4e1c11b320b0805461e207a64a6e520a114094bf07  sources/libusb/libusb-v1.0.30.tar.gz
-739de18ef0c6a5eeb4f11d969dfdf601a2a380624425a4abff9dbfba6138f01d  sources/redistribution-manifest.json
+ad649678e4607a9b5994fd659586b729df54a995c7e8a8debab62c7fd8569b13  sources/redistribution-manifest.json
 537b2ade623cb94b6edddfa5c61bf0b0af21484aa8365ea2531b686ea573249a  sources/scrcpy/scrcpy-v4.1.tar.gz
 b68381f06a7580e63400b3b6eb547ec57d8c3ebde70f9f40e0aba530ba05da27  sources/sdl/SDL-release-3.4.12.tar.gz

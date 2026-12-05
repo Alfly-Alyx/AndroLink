@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "androlinkVersion": "0.8.5",
-  "note": "Composants tiers d'AndroLink 0.8.5 dont le code source est fourni, reconnus dans l'archive portable publiée de cette version par l'empreinte SHA-256 de leurs fichiers.",
+  "androlinkVersion": "0.8.8",
+  "note": "Composants tiers d'AndroLink 0.8.8 dont le code source est fourni, reconnus dans l'archive portable publiée de cette version par l'empreinte SHA-256 de leurs fichiers.",
   "components": [
     {
       "id": "scrcpy",
