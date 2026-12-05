@@ -921,7 +921,7 @@
       "sources": [
         {
           "file": "dnsmasq_2.91-1+deb13u1.dsc",
-          "url": "https://deb.debian.org/debian/pool/main/d/dnsmasq/dnsmasq_2.91-1+deb13u1.dsc",
+          "url": "https://snapshot.debian.org/archive/debian/20260512T203713Z/pool/main/d/dnsmasq/dnsmasq_2.91-1%2Bdeb13u1.dsc",
           "sha256": "aee32c7ee792d7aff9fd35557dcdcd546d560749f1efd43b1227de286944c52e",
           "bytes": 2421
         },
