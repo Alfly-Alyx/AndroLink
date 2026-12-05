@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "androlinkVersion": "0.8.10",
-  "note": "Composants tiers d'AndroLink 0.8.10 dont le code source est fourni, reconnus dans l'archive portable publiée de cette version par l'empreinte SHA-256 de leurs fichiers.",
+  "androlinkVersion": "0.8.11",
+  "note": "Composants tiers d'AndroLink 0.8.11 dont le code source est fourni, reconnus dans l'archive portable publiée de cette version par l'empreinte SHA-256 de leurs fichiers.",
   "components": [
     {
       "id": "scrcpy",
@@ -141,6 +141,30 @@
       ],
       "noticePaths": [
         "licenses/scrcpy/libusb-1.0.30-COPYING.txt"
+      ]
+    },
+    {
+      "id": "tigervnc",
+      "version": "1.16.2",
+      "group": "windows",
+      "license": "GPL-2.0-or-later",
+      "sources": [
+        {
+          "file": "tigervnc-v1.16.2.tar.gz",
+          "url": "https://github.com/TigerVNC/tigervnc/archive/refs/tags/v1.16.2.tar.gz",
+          "sha256": "b107c0c8b8a962594281690366c24186e95c2ea4a169acbc0076aa62ed01f467",
+          "bytes": 2222162
+        }
+      ],
+      "coverage": "Upstream project source and general build instructions; external static dependencies of the official viewer are not identified by this archive.",
+      "binaries": [
+        {
+          "path": "tools/tigervnc/vncviewer64-1.16.2.exe",
+          "sha256": "58396d99556026da6b906c9ed51ad6cb5c840cc3fb65e53653c52ca5a80bfad9"
+        }
+      ],
+      "noticePaths": [
+        "licenses/tigervnc/LICENCE.TXT"
       ]
     }
   ]
