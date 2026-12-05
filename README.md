@@ -1,23 +1,27 @@
 # Codes sources des composants tiers d'AndroLink
 
-Cette branche contient le code source des logiciels d'autres auteurs livrés avec AndroLink (installateur et archives portables). Elle n'est jamais réécrite ni supprimée. Chaque version d'AndroLink a son étiquette (tag) : les sources qui correspondent à une version se trouvent sous l'étiquette de cette version.
+## AndroLink 0.8.0
+
+Cette version ne livrait pas encore les sources de ses composants tiers. Ils ont été reconnus dans son archive portable publiée, par l'empreinte SHA-256 de chacun de leurs fichiers. Cette étiquette contient leur code source : scrcpy 4.1, ffmpeg 8.1.2, dav1d 1.5.3, sdl 3.4.12, libusb 1.0.30.
+
+Les archives sont les archives officielles de chaque projet, avec les empreintes données dans `sources/redistribution-manifest.json`. ADB et le pilote USB de Google, .NET et les bibliothèques sous licence MIT ont leurs avis livrés avec AndroLink.
+
+Cette branche contient le code source des logiciels d'autres auteurs livrés avec AndroLink. Elle n'est jamais réécrite ni supprimée. Chaque version d'AndroLink a son étiquette (tag).
 
 - `sources/` : une archive de sources par composant, rangée dans le dossier du composant.
-- `sources/redistribution-manifest.json` : pour chaque composant, sa version, sa licence, l'adresse d'origine de chaque archive, son empreinte SHA-256 et les fichiers d'AndroLink qu'elle concerne.
-- `androlink-umtp/` : les sources complètes de `androlink-mtp-worker` (uMTP-Responder modifié pour AndroLink, GPL-3.0 ou ultérieure).
-- `SHA256SUMS.txt` : l'empreinte SHA-256 de chaque fichier de cette branche.
-
-Les textes des licences et les avis restent livrés avec AndroLink (dossier `licenses`, et Paramètres › À propos › Composants tiers et licences).
+- `SHA256SUMS.txt` : l'empreinte SHA-256 de chaque fichier de cette étiquette.
 
 ---
 
 # Source code of AndroLink's third-party components
 
-This branch contains the source code of the software by other authors shipped with AndroLink (installer and portable archives). It is never rewritten or deleted. Each AndroLink version has its own tag: the sources that match a version are under the tag of that version.
+## AndroLink 0.8.0
+
+This version did not ship the sources of its third-party components yet. They were recognized in its published portable archive, by the SHA-256 of each of their files. This tag holds their source code: scrcpy 4.1, ffmpeg 8.1.2, dav1d 1.5.3, sdl 3.4.12, libusb 1.0.30.
+
+The archives are each project's official archives, with the SHA-256 given in `sources/redistribution-manifest.json`. Google's ADB and USB driver, .NET and the MIT-licensed libraries have their notices shipped with AndroLink.
+
+This branch holds the source code of the software by other authors shipped with AndroLink. It is never rewritten or deleted. Each AndroLink version has its own tag.
 
 - `sources/`: one source archive per component, in the component's folder.
-- `sources/redistribution-manifest.json`: for each component, its version, its license, the original address of each archive, its SHA-256 and the AndroLink files it covers.
-- `androlink-umtp/`: the complete source of `androlink-mtp-worker` (uMTP-Responder modified for AndroLink, GPL-3.0-or-later).
-- `SHA256SUMS.txt`: the SHA-256 of every file of this branch.
-
-The license texts and notices are still shipped with AndroLink (`licenses` folder, and Paramètres › À propos › Composants tiers et licences).
+- `SHA256SUMS.txt`: the SHA-256 of every file of this tag.
