@@ -1,8 +1,8 @@
 # Codes sources des composants tiers d'AndroLink
 
-## AndroLink 0.6.0
+## AndroLink 0.6.1
 
-Les fichiers de cette version ne sont plus disponibles. Ses composants tiers ont été relevés dans l'historique du code d'AndroLink (commit `0484aec`). Cette version ne contenait aucun programme d'un autre auteur dont le code source doit être fourni : cette étiquette ne contient donc pas d'archive.
+Les fichiers de cette version ne sont plus disponibles. Ses composants tiers ont été relevés dans l'historique du code d'AndroLink (commit `52ab503`). Cette version ne contenait aucun programme d'un autre auteur dont le code source doit être fourni : cette étiquette ne contient donc pas d'archive.
 
 Ses composants (ADB et pilote USB de Google, .NET et bibliothèques sous licence MIT, compagnons d'AndroLink, installateur Inno Setup) n'ont pas de source à fournir.
 
@@ -15,9 +15,9 @@ Cette branche contient le code source des logiciels d'autres auteurs livrés ave
 
 # Source code of AndroLink's third-party components
 
-## AndroLink 0.6.0
+## AndroLink 0.6.1
 
-The files of this version are no longer available. Its third-party components were found in the history of AndroLink's code (commit `0484aec`). This version held no program by another author whose source code has to be provided: this tag therefore holds no archive.
+The files of this version are no longer available. Its third-party components were found in the history of AndroLink's code (commit `52ab503`). This version held no program by another author whose source code has to be provided: this tag therefore holds no archive.
 
 Its components (Google's ADB and USB driver, .NET and MIT-licensed libraries, AndroLink's companions, Inno Setup installer) have no source to provide.
 
