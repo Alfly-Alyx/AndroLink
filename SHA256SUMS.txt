@@ -1,5 +1,5 @@
 ba43d9a411849e649956b8dab3cf1d490a83e2ec5e5dcda9fcc650d3efa6ac21  sources/adb/adb-aosp-1cf2f017d312f73b3dc53bda85ef2610e35a80e9.tar.gz
-98d525203c047ab96420a177d6198390b2f82544553ff4feaa245b1dc9cdae48  sources/complements-manifest.json
+08fe92c52444daa9f9fe8bfcb6fb3d497bf2924adf52e51a40a585089c608491  sources/complements-manifest.json
 cf56e3dae4a40ddc488fd68fb64fa914067a5dd07bf5d2a3c64f05689dbf52cb  sources/dotnet-8.0.30/dotnet-runtime-v8.0.30.tar.gz
 fe20bc66213129e980bb2dc6349204131f51747bf1aaa4f69bdfdeacfed77d69  sources/dotnet-8.0.30/dotnet-winforms-v8.0.30.tar.gz
 5c036cef022d065b89de90f87dc1ed2cc9817fde40d3c0b1f949c695d0b65040  sources/dotnet-8.0.30/dotnet-wpf-v8.0.30.tar.gz
