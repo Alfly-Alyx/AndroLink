@@ -1,6 +1,6 @@
 # Codes sources des composants tiers d'AndroLink
 
-## AndroLink 0.8.1
+## AndroLink 0.8.3
 
 Cette version ne livrait pas encore les sources de ses composants tiers. Ils ont été reconnus dans son archive portable publiée, par l'empreinte SHA-256 de chacun de leurs fichiers. Cette étiquette contient leur code source : scrcpy 4.1, ffmpeg 8.1.2, dav1d 1.5.3, sdl 3.4.12, libusb 1.0.30.
 
@@ -15,7 +15,7 @@ Cette branche contient le code source des logiciels d'autres auteurs livrés ave
 
 # Source code of AndroLink's third-party components
 
-## AndroLink 0.8.1
+## AndroLink 0.8.3
 
 This version did not ship the sources of its third-party components yet. They were recognized in its published portable archive, by the SHA-256 of each of their files. This tag holds their source code: scrcpy 4.1, ffmpeg 8.1.2, dav1d 1.5.3, sdl 3.4.12, libusb 1.0.30.
 
