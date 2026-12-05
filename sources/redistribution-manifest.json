@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "androlinkVersion": "0.8.15",
-  "note": "Composants tiers d'AndroLink 0.8.15 dont le code source est fourni, reconnus dans l'archive portable publiée de cette version par l'empreinte SHA-256 de leurs fichiers.",
+  "androlinkVersion": "0.8.16",
+  "note": "Composants tiers d'AndroLink 0.8.16 dont le code source est fourni, reconnus dans l'archive portable publiée de cette version par l'empreinte SHA-256 de leurs fichiers.",
   "components": [
     {
       "id": "aurora-4.7.5",
