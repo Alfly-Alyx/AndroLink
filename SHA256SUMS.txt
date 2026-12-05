@@ -1,1 +1,1 @@
-6737b8f17c90b7ce144de1995d79a4a1f2355c321dc7959b41706b31dc1d6aed  sources/redistribution-manifest.json
+3abcac293b868ff3745a3d193577b9cfd581c1bca85c6fb23e251ce076c3ec0e  sources/redistribution-manifest.json

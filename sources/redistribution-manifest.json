@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "androlinkVersion": "0.5.2",
-  "androlinkCommit": "0f74e7b",
-  "note": "Aucun composant dont le code source doit être fourni dans AndroLink 0.5.2 (relevé dans l'historique du code).",
+  "androlinkVersion": "0.5.3",
+  "androlinkCommit": "324cf43",
+  "note": "Aucun composant dont le code source doit être fourni dans AndroLink 0.5.3 (relevé dans l'historique du code).",
   "components": []
 }
