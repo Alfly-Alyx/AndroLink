@@ -19,7 +19,7 @@ aa1335ddb56712a4acca7bb0a2dc0870818b508b6054feb3be253075b6a9ed03  sources/androi
 53e03bc065b26b2227b5fdca6776cbfa0d1a69afb8f3c1e96c1743fa54320196  sources/android/startup-runtime-1.1.1-sources.jar
 3daf3a210e213f1675e6ea9ae2a9c0b9c837b42805835b65d999eca58fbddc90  sources/android/tracing-1.2.0-sources.jar
 135016af471acf4cd9583d36ceb779710c6b46812ccaaef7c526d5d60eae6b0b  sources/android/versionedparcelable-1.1.1-sources.jar
-0f09d7f3d8529223b0e266f1dc192c580534eb1ddcf3a4e80a2180a4c0e28793  sources/complements-manifest.json
+e18067c2c4c23efade9f02bc810163e333b02ebad0793f017434af81449d2757  sources/complements-manifest.json
 25ffd0053a423b00c2e08010c00e07b6044b7288aa6dffcf741b7bce2b0b87e7  sources/dotnet-10.0.11/dotnet-runtime-v10.0.11.tar.gz
 d13bcf09fc0c1d9dd676de91081184b4ace776dd0c846493e008cab408ea9548  sources/dotnet-10.0.11/dotnet-winforms-v10.0.11.tar.gz
 bd0e55739cdfea07e5188e84071e5ee9b16e8c123e7b5be3409157af0c51d6df  sources/dotnet-10.0.11/dotnet-wpf-v10.0.11.tar.gz
@@ -35,3 +35,4 @@ c0bc1d96519122036a48261e1fd4acb66946369e88adb3b692ae868fed34a61c  sources/nuget/
 2b4966e9b4abb1eb880c5126a89d18f7cb4c324998c14d3124e917d58c2f0993  sources/nuget/RBush-4.0.0-b869032.tar.gz
 e3c305e2bf41d00f7aba51b9cdd151567dfe32c616ad322561ac59e3d6a4593b  sources/nuget/SSH.NET-2026.0.0-7b2fd3d.tar.gz
 84b636f74d8166924bc487322dfa1e71055d47ff6315050f0051667d5b9c0faa  sources/nuget/SixLabors.Fonts-1.0.0-32bef42.tar.gz
+7779ad88d0ceee353bd262b84d27f6564d607387475272150b74101f6ad38fae  sources/nuget/System.Numerics.Tensors-9.0.0-9d5a6a9.tar.gz

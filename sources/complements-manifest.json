@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "androlinkVersion": "0.8.21",
-  "complements": "sources-0.8.21",
+  "androlinkVersion": "0.8.22",
+  "complements": "sources-0.8.22",
   "components": [
     {
       "id": "adb",
@@ -213,6 +213,19 @@
       ]
     },
     {
+      "id": "nuget-System.Numerics.Tensors",
+      "name": "System.Numerics.Tensors",
+      "version": "9.0.0",
+      "upstream": "https://github.com/dotnet/runtime",
+      "ref": "9d5a6a9aa463d6d10b0b0ba6d5982cc82f363dc3",
+      "sources": [
+        {
+          "file": "sources/nuget/System.Numerics.Tensors-9.0.0-9d5a6a9.tar.gz",
+          "sha256": "7779ad88d0ceee353bd262b84d27f6564d607387475272150b74101f6ad38fae"
+        }
+      ]
+    },
+    {
       "id": "inno-setup",
       "name": "Inno Setup",
       "version": "7.1.0",
@@ -314,5 +327,8 @@
         }
       ]
     }
+  ],
+  "unavailable": [
+    "Microsoft.ML.OnnxRuntime.Managed/1.29.0"
   ]
 }
