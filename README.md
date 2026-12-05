@@ -1,23 +1,19 @@
-# Codes sources des composants tiers d'AndroLink
+# Compléments de sources d'AndroLink 0.1.0
 
-Cette branche contient le code source des logiciels d'autres auteurs livrés avec AndroLink (installateur et archives portables). Elle n'est jamais réécrite ni supprimée. Chaque version d'AndroLink a son étiquette (tag) : les sources qui correspondent à une version se trouvent sous l'étiquette de cette version.
+Cette étiquette complète `sources-0.1.0`. Elle contient le code source des composants tiers d'AndroLink 0.1.0 dont la licence n'oblige pas à le fournir : Android Debug Bridge (platform-tools) 36.0.0, .NET Runtime 8.0.30, WPF 8.0.30, Windows Forms 8.0.30, Inno Setup 7.1.0. Les fichiers de cette version ne sont plus disponibles : ses composants ont été relevés dans l'historique du code d'AndroLink (compilé avec .NET 8 autonome) et leurs versions sont celles de la 0.8.0, construite le même mois.
 
-- `sources/` : une archive de sources par composant, rangée dans le dossier du composant.
-- `sources/redistribution-manifest.json` : pour chaque composant, sa version, sa licence, l'adresse d'origine de chaque archive, son empreinte SHA-256 et les fichiers d'AndroLink qu'elle concerne.
-- `androlink-umtp/` : les sources complètes de `androlink-mtp-worker` (uMTP-Responder modifié pour AndroLink, GPL-3.0 ou ultérieure).
-- `SHA256SUMS.txt` : l'empreinte SHA-256 de chaque fichier de cette branche.
+Chaque archive vient du dépôt officiel du projet, à la version ou au commit exact indiqué dans `sources/complements-manifest.json`. Pour ADB, Google n'a pas publié d'étiquette de source pour les versions 36 et 37 : l'archive est le dernier état public du module adb d'AOSP. BouncyCastle est déjà dans `sources-0.1.0` quand cette version le contient.
 
-Les textes des licences et les avis restent livrés avec AndroLink (dossier `licenses`, et Paramètres › À propos › Composants tiers et licences).
+- `sources/` : une archive par composant.
+- `SHA256SUMS.txt` : l'empreinte SHA-256 de chaque fichier de cette étiquette.
 
 ---
 
-# Source code of AndroLink's third-party components
+# AndroLink 0.1.0 source complements
 
-This branch contains the source code of the software by other authors shipped with AndroLink (installer and portable archives). It is never rewritten or deleted. Each AndroLink version has its own tag: the sources that match a version are under the tag of that version.
+This tag completes `sources-0.1.0`. It holds the source code of the third-party components of AndroLink 0.1.0 whose license does not require providing it: Android Debug Bridge (platform-tools) 36.0.0, .NET Runtime 8.0.30, WPF 8.0.30, Windows Forms 8.0.30, Inno Setup 7.1.0. The files of this version are no longer available: its components were found in the history of AndroLink's code (built with self-contained .NET 8) and their versions are those of 0.8.0, built the same month.
 
-- `sources/`: one source archive per component, in the component's folder.
-- `sources/redistribution-manifest.json`: for each component, its version, its license, the original address of each archive, its SHA-256 and the AndroLink files it covers.
-- `androlink-umtp/`: the complete source of `androlink-mtp-worker` (uMTP-Responder modified for AndroLink, GPL-3.0-or-later).
-- `SHA256SUMS.txt`: the SHA-256 of every file of this branch.
+Each archive comes from the project's official repository, at the exact version or commit given in `sources/complements-manifest.json`. For ADB, Google has published no source tag for versions 36 and 37: the archive is the last public state of the AOSP adb module. BouncyCastle is already in `sources-0.1.0` when this version contains it.
 
-The license texts and notices are still shipped with AndroLink (`licenses` folder, and Paramètres › À propos › Composants tiers et licences).
+- `sources/`: one archive per component.
+- `SHA256SUMS.txt`: the SHA-256 of every file of this tag.
