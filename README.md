@@ -1,8 +1,8 @@
 # Codes sources des composants tiers d'AndroLink
 
-## AndroLink 0.8.18
+## AndroLink 0.8.20
 
-Cette étiquette contient les sources livrées avec AndroLink 0.8.18, octet pour octet comme dans sa release (dossier `sources/` et `tools/intelligent-worker/sources/`). S'y ajoutent les sources publiées depuis pour les mêmes fichiers, identiques dans cette version : bibliothèques de TigerVNC 1.16.2 (`sources/tigervnc-deps`), de F-Droid et d'Aurora Store (`sources/fdroid-aurora-deps`) et BouncyCastle.Cryptography 2.7.0 (`sources/bouncycastle-csharp`).
+Cette étiquette contient les sources livrées avec AndroLink 0.8.20, octet pour octet comme dans sa release (dossier `sources/` et `tools/intelligent-worker/sources/`). S'y ajoutent les sources publiées depuis pour les mêmes fichiers, identiques dans cette version : bibliothèques de TigerVNC 1.16.2 (`sources/tigervnc-deps`), de F-Droid et d'Aurora Store (`sources/fdroid-aurora-deps`) et BouncyCastle.Cryptography 2.7.0 (`sources/bouncycastle-csharp`).
 
 Cette branche contient le code source des logiciels d'autres auteurs livrés avec AndroLink (installateur et archives portables). Elle n'est jamais réécrite ni supprimée. Chaque version d'AndroLink a son étiquette (tag) : les sources qui correspondent à une version se trouvent sous l'étiquette de cette version.
 
@@ -17,9 +17,9 @@ Les textes des licences et les avis restent livrés avec AndroLink (dossier `lic
 
 # Source code of AndroLink's third-party components
 
-## AndroLink 0.8.18
+## AndroLink 0.8.20
 
-This tag holds the sources shipped with AndroLink 0.8.18, byte for byte as in its release (`sources/` folder and `tools/intelligent-worker/sources/`). Added to them are the sources published since for the same files, identical in this version: libraries of TigerVNC 1.16.2 (`sources/tigervnc-deps`), of F-Droid and Aurora Store (`sources/fdroid-aurora-deps`) and BouncyCastle.Cryptography 2.7.0 (`sources/bouncycastle-csharp`).
+This tag holds the sources shipped with AndroLink 0.8.20, byte for byte as in its release (`sources/` folder and `tools/intelligent-worker/sources/`). Added to them are the sources published since for the same files, identical in this version: libraries of TigerVNC 1.16.2 (`sources/tigervnc-deps`), of F-Droid and Aurora Store (`sources/fdroid-aurora-deps`) and BouncyCastle.Cryptography 2.7.0 (`sources/bouncycastle-csharp`).
 
 This branch contains the source code of the software by other authors shipped with AndroLink (installer and portable archives). It is never rewritten or deleted. Each AndroLink version has its own tag: the sources that match a version are under the tag of that version.
 
