@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "androlinkVersion": "0.8.18",
-  "complements": "sources-0.8.18",
+  "androlinkVersion": "0.8.20",
+  "complements": "sources-0.8.20",
   "components": [
     {
       "id": "adb",
       "name": "Android Debug Bridge (platform-tools)",
-      "version": "36.0.0",
+      "version": "36.0.2",
       "upstream": "https://android.googlesource.com/platform/packages/modules/adb",
       "ref": "1cf2f017d312f73b3dc53bda85ef2610e35a80e9",
       "sources": [
