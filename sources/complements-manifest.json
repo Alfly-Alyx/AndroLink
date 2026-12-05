@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "androlinkVersion": "0.5.3",
-  "complements": "sources-0.5.3",
+  "androlinkVersion": "0.6.0",
+  "complements": "sources-0.6.0",
   "components": [
     {
       "id": "adb",
