@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "androlinkVersion": "0.8.20",
-  "complements": "sources-0.8.20",
+  "androlinkVersion": "0.8.21",
+  "complements": "sources-0.8.21",
   "components": [
     {
       "id": "adb",
       "name": "Android Debug Bridge (platform-tools)",
-      "version": "36.0.2",
+      "version": "37.0.1",
       "upstream": "https://android.googlesource.com/platform/packages/modules/adb",
       "ref": "1cf2f017d312f73b3dc53bda85ef2610e35a80e9",
       "sources": [
@@ -83,6 +83,19 @@
       ]
     },
     {
+      "id": "nuget-Community.MarcusW.VncClient",
+      "name": "Community.MarcusW.VncClient",
+      "version": "2.0.8",
+      "upstream": "https://github.com/karbonbaron/MarcusW.VncClient",
+      "ref": "23b030ace13efa17e6afcbde90a2c3d0dd8ad8a2",
+      "sources": [
+        {
+          "file": "sources/nuget/MarcusW.VncClient-2.0.8-23b030a.tar.gz",
+          "sha256": "2ce80becbe759596b5e9d72cd6dddd7058ab21d5e7472e173091508ed2a2c5c0"
+        }
+      ]
+    },
+    {
       "id": "nuget-DocumentFormat.OpenXml.Framework",
       "name": "DocumentFormat.OpenXml.Framework",
       "version": "3.1.1",
@@ -137,26 +150,26 @@
     {
       "id": "nuget-Microsoft.Extensions.DependencyInjection.Abstractions",
       "name": "Microsoft.Extensions.DependencyInjection.Abstractions",
-      "version": "8.0.2",
-      "upstream": "https://github.com/dotnet/runtime",
-      "ref": "81cabf2857a01351e5ab578947c7403a5b128ad1",
+      "version": "10.0.2",
+      "upstream": "https://github.com/dotnet/dotnet",
+      "ref": "44525024595742ebe09023abe709df51de65009b",
       "sources": [
         {
-          "file": "sources/nuget/Microsoft.Extensions.DependencyInjection.Abstractions-8.0.2-81cabf2.tar.gz",
-          "sha256": "49d2ebe027bdb6d9f05be8c18a88375e54978b89a1a1fcc4c211a615401eb9da"
+          "file": "sources/nuget/Microsoft.Extensions.DependencyInjection.Abstractions-10.0.2-4452502.tar.gz",
+          "sha256": "c0bc1d96519122036a48261e1fd4acb66946369e88adb3b692ae868fed34a61c"
         }
       ]
     },
     {
       "id": "nuget-Microsoft.Extensions.Logging.Abstractions",
       "name": "Microsoft.Extensions.Logging.Abstractions",
-      "version": "8.0.3",
-      "upstream": "https://github.com/dotnet/runtime",
-      "ref": "eba546b0f0d448e0176a2222548fd7a2fbf464c0",
+      "version": "10.0.2",
+      "upstream": "https://github.com/dotnet/dotnet",
+      "ref": "44525024595742ebe09023abe709df51de65009b",
       "sources": [
         {
-          "file": "sources/nuget/Microsoft.Extensions.Logging.Abstractions-8.0.3-eba546b.tar.gz",
-          "sha256": "d24dc3b6df28e68490fe0a50dda6f69b1bed5f2f2913338462ca99308fc7e7da"
+          "file": "sources/nuget/Microsoft.Extensions.Logging.Abstractions-10.0.2-4452502.tar.gz",
+          "sha256": "3fd497e41161abecd85426bede424bdf43fe048542c3a50247a1c5416740646b"
         }
       ]
     },
@@ -209,6 +222,95 @@
         {
           "file": "sources/inno-setup/issrc-is-7_1_0.tar.gz",
           "sha256": "2b7e8a9b42d30babdaa653e86ea7214d5d689691cb844db5a5bb8b8c791950bc"
+        }
+      ]
+    },
+    {
+      "id": "android-libraries",
+      "name": "AndroidX, Kotlin, kotlinx.coroutines, JSpecify",
+      "version": "voir les fichiers / see files",
+      "upstream": "https://maven.google.com, https://repo1.maven.org",
+      "ref": "sources jars",
+      "sources": [
+        {
+          "file": "sources/android/annotation-experimental-1.4.1-sources.jar",
+          "sha256": "783a221a7c1093ff8932053998a69a24489f7930806a32b55366108146d29c1d"
+        },
+        {
+          "file": "sources/android/annotation-jvm-1.8.1-sources.jar",
+          "sha256": "5add69d7bb907ade52823bf4b15730a1a32cfce6657bfbe7eb865b00107a6369"
+        },
+        {
+          "file": "sources/android/annotations-13.0-sources.jar",
+          "sha256": "42a5e144b8e81d50d6913d1007b695e62e614705268d8cf9f13dbdc478c2c68e"
+        },
+        {
+          "file": "sources/android/collection-jvm-1.4.2-sources.jar",
+          "sha256": "9cdb219ee75724515c232ae2bb04403c1fd1b40208c61d92aaa6452836d943c5"
+        },
+        {
+          "file": "sources/android/concurrent-futures-1.1.0-sources.jar",
+          "sha256": "cc06fb6045a6c066f50e237a3c2126bc88c16d358a57b3612ba633c9f530b0a0"
+        },
+        {
+          "file": "sources/android/core-1.16.0-sources.jar",
+          "sha256": "ed8ec0b5d74352b852c5eda44a6f21cdb726fd2a94293dc2609219330136b207"
+        },
+        {
+          "file": "sources/android/core-common-2.2.0-sources.jar",
+          "sha256": "563d430880d847890029234386ef03adb95403c34f3c9dec3a7002e2f4007ae4"
+        },
+        {
+          "file": "sources/android/core-runtime-2.2.0-sources.jar",
+          "sha256": "4adaab3a8ab711634d566d2e239e199af8b5ac92c1de85540dc34c7040754e96"
+        },
+        {
+          "file": "sources/android/core-viewtree-1.0.0-sources.jar",
+          "sha256": "7026f2086f667720c43d4ca6bc58ab016d122ae0a404ca94e5fef6a7090e0984"
+        },
+        {
+          "file": "sources/android/interpolator-1.0.0-sources.jar",
+          "sha256": "fa13ada71fe7bd9461f622f418e7c16a18e85da7708fb505c75229a9b8830345"
+        },
+        {
+          "file": "sources/android/jspecify-1.0.0-sources.jar",
+          "sha256": "adf0898191d55937fb3192ba971826f4f294292c4a960740f3c27310e7b70296"
+        },
+        {
+          "file": "sources/android/kotlin-stdlib-1.8.22-sources.jar",
+          "sha256": "e60342da94ab52368157917916775b7f2f03bbd728aad3c9e86c3f02a93dbeec"
+        },
+        {
+          "file": "sources/android/kotlinx-coroutines-android-1.6.4-sources.jar",
+          "sha256": "cc2c16ed89092c1ccb41db572d9da8e3b2f730fce4ba66687d47f6dc5ed7ec99"
+        },
+        {
+          "file": "sources/android/kotlinx-coroutines-core-jvm-1.6.4-sources.jar",
+          "sha256": "aa1335ddb56712a4acca7bb0a2dc0870818b508b6054feb3be253075b6a9ed03"
+        },
+        {
+          "file": "sources/android/lifecycle-common-2.6.2-sources.jar",
+          "sha256": "9b194a75aa6724bdac277be839eddd5d49192d64389d5ac02d1f6bb6c334124e"
+        },
+        {
+          "file": "sources/android/lifecycle-runtime-2.6.2-sources.jar",
+          "sha256": "07129c61c68a7c4333aeabe1712827c33677f973db29bc11b99044463899b13d"
+        },
+        {
+          "file": "sources/android/profileinstaller-1.3.0-sources.jar",
+          "sha256": "1d53d3dd1665143812f7fab691ca25f2f65d6c4daf7b6e607945b8f601d6244c"
+        },
+        {
+          "file": "sources/android/startup-runtime-1.1.1-sources.jar",
+          "sha256": "53e03bc065b26b2227b5fdca6776cbfa0d1a69afb8f3c1e96c1743fa54320196"
+        },
+        {
+          "file": "sources/android/tracing-1.2.0-sources.jar",
+          "sha256": "3daf3a210e213f1675e6ea9ae2a9c0b9c837b42805835b65d999eca58fbddc90"
+        },
+        {
+          "file": "sources/android/versionedparcelable-1.1.1-sources.jar",
+          "sha256": "135016af471acf4cd9583d36ceb779710c6b46812ccaaef7c526d5d60eae6b0b"
         }
       ]
     }
