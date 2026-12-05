@@ -1,5 +1,5 @@
 ba43d9a411849e649956b8dab3cf1d490a83e2ec5e5dcda9fcc650d3efa6ac21  sources/adb/adb-aosp-1cf2f017d312f73b3dc53bda85ef2610e35a80e9.tar.gz
-e1a3a77bc56dfc28fa0ea1940394b9668ad239ddcb3592950c1fa2e4c7b1a2e2  sources/complements-manifest.json
+ef1d1e193f1df1b31de8bc93376961da22ce33defa4c5c5da9f13f0b9c7909a8  sources/complements-manifest.json
 25ffd0053a423b00c2e08010c00e07b6044b7288aa6dffcf741b7bce2b0b87e7  sources/dotnet-10.0.11/dotnet-runtime-v10.0.11.tar.gz
 d13bcf09fc0c1d9dd676de91081184b4ace776dd0c846493e008cab408ea9548  sources/dotnet-10.0.11/dotnet-winforms-v10.0.11.tar.gz
 bd0e55739cdfea07e5188e84071e5ee9b16e8c123e7b5be3409157af0c51d6df  sources/dotnet-10.0.11/dotnet-wpf-v10.0.11.tar.gz
@@ -8,6 +8,9 @@ bd0e55739cdfea07e5188e84071e5ee9b16e8c123e7b5be3409157af0c51d6df  sources/dotnet
 996016fb477714a194fff6848b9d2168ff5639c38a6926f7b0a970d7e40f5dc1  sources/nuget/ClosedXML.Parser-2.0.0-658973a.tar.gz
 f673467087a70e3784b0e9c1e03474b149d3655041d533c563ee26588a1fc0ae  sources/nuget/ExcelDataReader-3.9.0-f3343f5.tar.gz
 c6f642520def30a1d4a850181bf2efebddc1897cc60ba4ffcb86c0f64af9fcac  sources/nuget/ExcelNumberFormat-1.1.0.tar.gz
+49d2ebe027bdb6d9f05be8c18a88375e54978b89a1a1fcc4c211a615401eb9da  sources/nuget/Microsoft.Extensions.DependencyInjection.Abstractions-8.0.2-81cabf2.tar.gz
+d24dc3b6df28e68490fe0a50dda6f69b1bed5f2f2913338462ca99308fc7e7da  sources/nuget/Microsoft.Extensions.Logging.Abstractions-8.0.3-eba546b.tar.gz
 2accad8cc40ec7a5f1e2a03e26169d887dddf024d7fc7f6f251af761672590e7  sources/nuget/Open-XML-SDK-3.1.1-f9e6ad7.tar.gz
 2b4966e9b4abb1eb880c5126a89d18f7cb4c324998c14d3124e917d58c2f0993  sources/nuget/RBush-4.0.0-b869032.tar.gz
+e3c305e2bf41d00f7aba51b9cdd151567dfe32c616ad322561ac59e3d6a4593b  sources/nuget/SSH.NET-2026.0.0-7b2fd3d.tar.gz
 84b636f74d8166924bc487322dfa1e71055d47ff6315050f0051667d5b9c0faa  sources/nuget/SixLabors.Fonts-1.0.0-32bef42.tar.gz

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "androlinkVersion": "0.8.10",
-  "complements": "sources-0.8.10",
+  "androlinkVersion": "0.8.11",
+  "complements": "sources-0.8.11",
   "components": [
     {
       "id": "adb",
@@ -135,6 +135,32 @@
       ]
     },
     {
+      "id": "nuget-Microsoft.Extensions.DependencyInjection.Abstractions",
+      "name": "Microsoft.Extensions.DependencyInjection.Abstractions",
+      "version": "8.0.2",
+      "upstream": "https://github.com/dotnet/runtime",
+      "ref": "81cabf2857a01351e5ab578947c7403a5b128ad1",
+      "sources": [
+        {
+          "file": "sources/nuget/Microsoft.Extensions.DependencyInjection.Abstractions-8.0.2-81cabf2.tar.gz",
+          "sha256": "49d2ebe027bdb6d9f05be8c18a88375e54978b89a1a1fcc4c211a615401eb9da"
+        }
+      ]
+    },
+    {
+      "id": "nuget-Microsoft.Extensions.Logging.Abstractions",
+      "name": "Microsoft.Extensions.Logging.Abstractions",
+      "version": "8.0.3",
+      "upstream": "https://github.com/dotnet/runtime",
+      "ref": "eba546b0f0d448e0176a2222548fd7a2fbf464c0",
+      "sources": [
+        {
+          "file": "sources/nuget/Microsoft.Extensions.Logging.Abstractions-8.0.3-eba546b.tar.gz",
+          "sha256": "d24dc3b6df28e68490fe0a50dda6f69b1bed5f2f2913338462ca99308fc7e7da"
+        }
+      ]
+    },
+    {
       "id": "nuget-RBush.Signed",
       "name": "RBush.Signed",
       "version": "4.0.0",
@@ -144,6 +170,19 @@
         {
           "file": "sources/nuget/RBush-4.0.0-b869032.tar.gz",
           "sha256": "2b4966e9b4abb1eb880c5126a89d18f7cb4c324998c14d3124e917d58c2f0993"
+        }
+      ]
+    },
+    {
+      "id": "nuget-SSH.NET",
+      "name": "SSH.NET",
+      "version": "2026.0.0",
+      "upstream": "https://github.com/sshnet/SSH.NET",
+      "ref": "7b2fd3dbf2c86a80a7b06cea020aa5f821c9902e",
+      "sources": [
+        {
+          "file": "sources/nuget/SSH.NET-2026.0.0-7b2fd3d.tar.gz",
+          "sha256": "e3c305e2bf41d00f7aba51b9cdd151567dfe32c616ad322561ac59e3d6a4593b"
         }
       ]
     },
