@@ -529,7 +529,7 @@ ce203e7d4cfaba859502b958824511f328f6f142945277251d3c452406374377  sources/linux-
 8ed30829efe3f02d1c36964d0b38847f9d41d805d28e2ab486781a77a7894a77  sources/linux-x11vnc-0.9.17-1/x11vnc_0.9.17-1.dsc
 3ab47c042bc1c33f00c7e9273ab674665b85ab10592a8e0425589fe7f3eb1a69  sources/linux-x11vnc-0.9.17-1/x11vnc_0.9.17.orig.tar.gz
 0e09dfb7f096bc3f10b9de68ffecf13839fa22ae46fd9b227cec890d204ca1dc  sources/omw-en/omw-en-2.0.tar.xz
-544f56a0b25cbe00c2d28a26339c9997bb9f88beef1407182cfbbdd819b7f71a  sources/redistribution-manifest.json
+fa4794ab07bf8f81289053a00f403c0217fb930ef264ec387c8cfeefa15f4654  sources/redistribution-manifest.json
 537b2ade623cb94b6edddfa5c61bf0b0af21484aa8365ea2531b686ea573249a  sources/scrcpy/scrcpy-v4.1.tar.gz
 b68381f06a7580e63400b3b6eb547ec57d8c3ebde70f9f40e0aba530ba05da27  sources/sdl/SDL-release-3.4.12.tar.gz
 9f6c7c70130163075e37de2f69c96256e41f95f32ac1b49712f6d705706af399  sources/tigervnc-deps/LISEZ-MOI.md
