@@ -1,8 +1,8 @@
 ba43d9a411849e649956b8dab3cf1d490a83e2ec5e5dcda9fcc650d3efa6ac21  sources/adb/adb-aosp-1cf2f017d312f73b3dc53bda85ef2610e35a80e9.tar.gz
-723d53789a617e8faff37fee7c6e0ae4b8b576f6b49744ae9c9f42010c6c5cca  sources/complements-manifest.json
-ddbe4c3d95efcb7b0221905c18e6fab1fa94f078d23de97f2ea798800774141e  sources/dotnet-10.0.12/dotnet-runtime-v10.0.12.tar.gz
-39996c0d4c9ccdcc4bb188dabd098aff27261f4df43da611dc79a3c0817847b4  sources/dotnet-10.0.12/dotnet-winforms-v10.0.12.tar.gz
-ef299fb9a6c4089bcebbd6af65d1d0fe83a62e87e0b2b2babc4e7ccabf618e7b  sources/dotnet-10.0.12/dotnet-wpf-v10.0.12.tar.gz
+d6233034d717039b92688961a06a2acb2e6aa9bba4bf1ed74d055351be7f1cb1  sources/complements-manifest.json
+25ffd0053a423b00c2e08010c00e07b6044b7288aa6dffcf741b7bce2b0b87e7  sources/dotnet-10.0.11/dotnet-runtime-v10.0.11.tar.gz
+d13bcf09fc0c1d9dd676de91081184b4ace776dd0c846493e008cab408ea9548  sources/dotnet-10.0.11/dotnet-winforms-v10.0.11.tar.gz
+bd0e55739cdfea07e5188e84071e5ee9b16e8c123e7b5be3409157af0c51d6df  sources/dotnet-10.0.11/dotnet-wpf-v10.0.11.tar.gz
 2b7e8a9b42d30babdaa653e86ea7214d5d689691cb844db5a5bb8b8c791950bc  sources/inno-setup/issrc-is-7_1_0.tar.gz
 68ebfbd882629e342478d52c47f72269c0e03aa4040a0a4739f464dd5155deee  sources/nuget/ClosedXML-0.105.1-b4ebe47.tar.gz
 996016fb477714a194fff6848b9d2168ff5639c38a6926f7b0a970d7e40f5dc1  sources/nuget/ClosedXML.Parser-2.0.0-658973a.tar.gz

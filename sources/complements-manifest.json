@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "androlinkVersion": "0.8.15",
-  "complements": "sources-0.8.15",
+  "androlinkVersion": "0.8.16",
+  "complements": "sources-0.8.16",
   "components": [
     {
       "id": "adb",
       "name": "Android Debug Bridge (platform-tools)",
-      "version": "37.0.1",
+      "version": "36.0.0",
       "upstream": "https://android.googlesource.com/platform/packages/modules/adb",
       "ref": "1cf2f017d312f73b3dc53bda85ef2610e35a80e9",
       "sources": [
@@ -20,39 +20,39 @@
     {
       "id": "dotnet-runtime",
       "name": ".NET Runtime",
-      "version": "10.0.12",
+      "version": "10.0.11",
       "upstream": "https://github.com/dotnet/runtime",
-      "ref": "v10.0.12",
+      "ref": "v10.0.11",
       "sources": [
         {
-          "file": "sources/dotnet-10.0.12/dotnet-runtime-v10.0.12.tar.gz",
-          "sha256": "ddbe4c3d95efcb7b0221905c18e6fab1fa94f078d23de97f2ea798800774141e"
+          "file": "sources/dotnet-10.0.11/dotnet-runtime-v10.0.11.tar.gz",
+          "sha256": "25ffd0053a423b00c2e08010c00e07b6044b7288aa6dffcf741b7bce2b0b87e7"
         }
       ]
     },
     {
       "id": "dotnet-wpf",
       "name": "WPF",
-      "version": "10.0.12",
+      "version": "10.0.11",
       "upstream": "https://github.com/dotnet/wpf",
-      "ref": "v10.0.12",
+      "ref": "v10.0.11",
       "sources": [
         {
-          "file": "sources/dotnet-10.0.12/dotnet-wpf-v10.0.12.tar.gz",
-          "sha256": "ef299fb9a6c4089bcebbd6af65d1d0fe83a62e87e0b2b2babc4e7ccabf618e7b"
+          "file": "sources/dotnet-10.0.11/dotnet-wpf-v10.0.11.tar.gz",
+          "sha256": "bd0e55739cdfea07e5188e84071e5ee9b16e8c123e7b5be3409157af0c51d6df"
         }
       ]
     },
     {
       "id": "dotnet-winforms",
       "name": "Windows Forms",
-      "version": "10.0.12",
+      "version": "10.0.11",
       "upstream": "https://github.com/dotnet/winforms",
-      "ref": "v10.0.12",
+      "ref": "v10.0.11",
       "sources": [
         {
-          "file": "sources/dotnet-10.0.12/dotnet-winforms-v10.0.12.tar.gz",
-          "sha256": "39996c0d4c9ccdcc4bb188dabd098aff27261f4df43da611dc79a3c0817847b4"
+          "file": "sources/dotnet-10.0.11/dotnet-winforms-v10.0.11.tar.gz",
+          "sha256": "d13bcf09fc0c1d9dd676de91081184b4ace776dd0c846493e008cab408ea9548"
         }
       ]
     },
