@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedOn": "2026-09-12",
-  "branch": "0.8.17",
-  "baseCommit": "9cc242aedc76cce7b460cbe0317e650a3447d71e",
+  "checkedOn": "2026-09-27",
+  "branch": "0.8.18",
+  "baseCommit": "55a7c30df034eef0e2fb072656afa37eb8a0c52e",
   "components": [
     {
       "id": "scrcpy",
@@ -1122,6 +1122,39 @@
         {
           "path": "tools/mobile-linux/x11vnc_0.9.17-1_arm64.deb",
           "sha256": "ea82b6ef2d59e876de190bd33e4e64cfea58be6853208f40b27593a3dc8c9a1c"
+        }
+      ]
+    },
+    {
+      "id": "nokia-n9-x11vnc-0.9.5+0m6",
+      "version": "0.9.5+0m6",
+      "group": "nokia-n9",
+      "license": "GPL-2.0",
+      "binaryFile": "x11vnc_0.9.5+0m6_armel.deb",
+      "binarySha256": "736fe4554f31fd5c9efc68a3a3ae32643c7da891afcd4334d1800070f3776652",
+      "binaryUrl": "https://wunderwungiel.pl/MeeGo/harmattan-dev.nokia.com/pool/harmattan/free/x/x11vnc/x11vnc_0.9.5%2B0m6_armel.deb",
+      "sources": [
+        {
+          "file": "x11vnc_0.9.5+0m6.dsc",
+          "url": "https://wunderwungiel.pl/MeeGo/harmattan-dev.nokia.com/pool/harmattan/free/x/x11vnc/x11vnc_0.9.5%2B0m6.dsc",
+          "sha256": "289312519f02f02f585d97032a498202df9798a871f595d5849e654f772c7655",
+          "bytes": 561
+        },
+        {
+          "file": "x11vnc_0.9.5+0m6.tar.gz",
+          "url": "https://wunderwungiel.pl/MeeGo/harmattan-dev.nokia.com/pool/harmattan/free/x/x11vnc/x11vnc_0.9.5%2B0m6.tar.gz",
+          "sha256": "0595b9fa33e720e9b8d5c7496edde184a86f942a7a7205f9caf3c7d95e32eb09",
+          "bytes": 1596915
+        }
+      ],
+      "noticePaths": [
+        "licenses/nokia-n9/x11vnc-COPYING.txt"
+      ],
+      "coverage": "The original Harmattan source package and its GPL-2.0 license are included with the ARMEL binary.",
+      "binaries": [
+        {
+          "path": "tools/nokia-n9/x11vnc_0.9.5+0m6_armel.deb",
+          "sha256": "736fe4554f31fd5c9efc68a3a3ae32643c7da891afcd4334d1800070f3776652"
         }
       ]
     }
