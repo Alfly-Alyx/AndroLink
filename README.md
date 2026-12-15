@@ -10,9 +10,9 @@ AndroLink vous permet de parcourir les fichiers de votre téléphone, retrouver 
 
 C’est un projet personnel et indépendant, édité par **Alfly-Alyx**.
 
-[**Télécharger la dernière version (gratuite)**](https://github.com/Alfly-Alyx/AndroLink-public/releases/latest) · [Toutes les versions](https://github.com/Alfly-Alyx/AndroLink-public/releases) · [English](#english)
+[**Télécharger la dernière version (gratuite)**](https://github.com/Alfly-Alyx/AndroLink/releases/latest) · [Toutes les versions](https://github.com/Alfly-Alyx/AndroLink/releases) · [English](#english)
 
-[**Découvrir l’interface d’AndroLink — Windows 10 et Windows 11**](https://alfly-alyx.github.io/AndroLink-public/)
+[**Découvrir l’interface d’AndroLink — Windows 10 et Windows 11**](https://alfly-alyx.github.io/AndroLink/)
 
 ## Pourquoi AndroLink ?
 
@@ -166,7 +166,7 @@ AndroLink lets you browse your phone’s files, find your photos, manage your co
 
 It is an independent personal project published by **Alfly-Alyx**.
 
-[**Download the latest release (free)**](https://github.com/Alfly-Alyx/AndroLink-public/releases/latest) · [All releases](https://github.com/Alfly-Alyx/AndroLink-public/releases)
+[**Download the latest release (free)**](https://github.com/Alfly-Alyx/AndroLink/releases/latest) · [All releases](https://github.com/Alfly-Alyx/AndroLink/releases)
 
 ### Why AndroLink?
 
@@ -223,9 +223,9 @@ Good to know: on Android, AndroLink relies on ADB, Android’s official tool for
 
 ### Download and compatibility
 
-[**Download the latest stable release**](https://github.com/Alfly-Alyx/AndroLink-public/releases/latest)
+[**Download the latest stable release**](https://github.com/Alfly-Alyx/AndroLink/releases/latest)
 
-[**Explore the AndroLink interface — Windows 10 and Windows 11**](https://alfly-alyx.github.io/AndroLink-public/)
+[**Explore the AndroLink interface — Windows 10 and Windows 11**](https://alfly-alyx.github.io/AndroLink/)
 
 The current Windows release includes:
 
@@ -244,9 +244,9 @@ Phone support:
 
 ---
 
-Une idée ou un souci ? Utilisez le formulaire proposé dans AndroLink, ou ouvrez un [ticket public](https://github.com/Alfly-Alyx/AndroLink-public/issues). N’y joignez pas de données personnelles.
+Une idée ou un souci ? Utilisez le formulaire proposé dans AndroLink, ou ouvrez un [ticket public](https://github.com/Alfly-Alyx/AndroLink/issues). N’y joignez pas de données personnelles.
 
-Have a suggestion or a problem? Use AndroLink’s feedback form or open a [public issue](https://github.com/Alfly-Alyx/AndroLink-public/issues). Do not include personal data in public reports.
+Have a suggestion or a problem? Use AndroLink’s feedback form or open a [public issue](https://github.com/Alfly-Alyx/AndroLink/issues). Do not include personal data in public reports.
 
 <sub>Android est une marque de Google LLC. Le robot Android est reproduit ou adapté à partir d’un travail créé et partagé par Google, selon la licence Creative Commons Attribution 3.0. AndroLink est un projet indépendant, sans affiliation ni approbation de Google LLC.
 
