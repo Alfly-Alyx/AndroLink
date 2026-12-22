@@ -145,8 +145,8 @@ Les téléphones pris en charge :
 
 - **Android 5.0 ou plus récent.**
 - **Librem 5 : AndroLink est compatible avec ce téléphone Linux.**
-- **Autres téléphones Linux :** leur prise en charge est en cours de développement.
-- **Nokia N9 :** la prise en charge reste partielle ou expérimentale.
+- **Autres téléphones Linux :** leur prise en charge est en cours de développement. La prise en charge reste partielle ou expérimentale.
+
 
 Les fonctions disponibles varient selon le téléphone et son système. Les éditions PC pour macOS et Linux ne sont pas encore distribuées ici. Les iPhone et iPad ne sont pas pris en charge actuellement.
 
@@ -239,8 +239,8 @@ Phone support:
 
 - **Android 5.0 or later.**
 - **Librem 5: AndroLink is compatible with this Linux phone.**
-- **Other Linux phones:** support is in development.
-- **Nokia N9:** support remains partial or experimental.
+- **Other Linux phones:** support is in development. Support remains partial or experimental.
+
 
 ---
 
