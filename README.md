@@ -8,7 +8,7 @@
 
 AndroLink vous permet de parcourir les fichiers de votre téléphone, retrouver vos photos, gérer vos contacts, vos SMS et vos MMS, sauvegarder vos données et changer de téléphone, depuis une seule application Windows. Vous n’avez aucun compte à créer, et vos données passent directement de votre téléphone à votre PC, sans serveur extérieur.
 
-C’est un projet personnel et indépendant, édité par **Alfly-Alyx**.
+C’est un projet personnel et indépendant, imaginé et édité par **Alfly-Alyx**.
 
 [**Télécharger la dernière version (gratuite)**](https://github.com/Alfly-Alyx/AndroLink/releases/latest) · [Toutes les versions](https://github.com/Alfly-Alyx/AndroLink/releases) · [English](#english)
 
