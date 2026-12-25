@@ -184,8 +184,8 @@
       "coverage": "Exact upstream data archive matched to the vocabulary source hashes.",
       "binaries": [
         {
-          "path": "sources/visual-vocabulary/wolf-visual-vocabulary-fr-v1.json",
-          "sha256": "5fe7748b6f16d97a807cccc0a7e27301cd9cd60ddef153ef9107b95f7aee4449"
+          "path": "ai/tinyclip-keywords-fr-en-v1.json",
+          "sha256": "d3c3182090d049abf583a7d8276fb25e970c976b109fe26cb97833c52688a00e"
         }
       ],
       "noticePaths": [
@@ -210,8 +210,8 @@
       "coverage": "Exact upstream data archive matched to the vocabulary source hashes.",
       "binaries": [
         {
-          "path": "sources/visual-vocabulary/wolf-visual-vocabulary-fr-v1.json",
-          "sha256": "5fe7748b6f16d97a807cccc0a7e27301cd9cd60ddef153ef9107b95f7aee4449"
+          "path": "ai/tinyclip-keywords-fr-en-v1.json",
+          "sha256": "d3c3182090d049abf583a7d8276fb25e970c976b109fe26cb97833c52688a00e"
         }
       ],
       "noticePaths": [

@@ -4,6 +4,7 @@ Cette branche contient le code source des logiciels d'autres auteurs livrés ave
 
 - `sources/` : une archive de sources par composant, rangée dans le dossier du composant.
 - `sources/redistribution-manifest.json` : pour chaque composant, sa version, sa licence, l'adresse d'origine de chaque archive, son empreinte SHA-256 et les fichiers d'AndroLink qu'elle concerne.
+- `sources/onnxruntime/` : la source d'ONNX Runtime 1.29.0, découpée en parties.
 - `androlink-umtp/` : les sources complètes de `androlink-mtp-worker` (uMTP-Responder modifié pour AndroLink, GPL-3.0 ou ultérieure).
 - `SHA256SUMS.txt` : l'empreinte SHA-256 de chaque fichier de cette branche.
 
@@ -17,6 +18,7 @@ This branch contains the source code of the software by other authors shipped wi
 
 - `sources/`: one source archive per component, in the component's folder.
 - `sources/redistribution-manifest.json`: for each component, its version, its license, the original address of each archive, its SHA-256 and the AndroLink files it covers.
+- `sources/onnxruntime/`: the source of ONNX Runtime 1.29.0, split into parts.
 - `androlink-umtp/`: the complete source of `androlink-mtp-worker` (uMTP-Responder modified for AndroLink, GPL-3.0-or-later).
 - `SHA256SUMS.txt`: the SHA-256 of every file of this branch.
 

@@ -1,0 +1,376 @@
+## Animaux
+elephant|éléphant|elephant|Elefant|elefante
+giraffe|girafe|giraffe|Giraffe|jirafa
+monkey|singe|monkey|Affe|mono
+gorilla|gorille|gorilla|Gorilla|gorila
+chimpanzee|chimpanzé|chimpanzee|Schimpanse|chimpancé
+lion|lion,lionne|lion|Löwe|león
+tiger|tigre|tiger|Tiger|tigre
+leopard|léopard|leopard|Leopard|leopardo
+cheetah|guépard|cheetah|Gepard|guepardo
+bear|ours|bear|Bär|oso
+polar bear|ours polaire,ours blanc|polar bear|Eisbär|oso polar
+panda|panda|panda|Panda|panda
+koala|koala|koala|Koala|koala
+kangaroo|kangourou|kangaroo|Känguru|canguro
+wolf|loup|wolf|Wolf|lobo
+wild boar|sanglier|wild boar|Wildschwein|jabalí
+pig|cochon,porc|pig|Schwein|cerdo
+piglet|porcelet|piglet|Ferkel|lechón
+goat|chèvre|goat|Ziege|cabra
+bull|taureau|bull|Stier|toro
+calf|veau|calf|Kalb|ternero
+donkey|âne|donkey|Esel|burro
+hippopotamus|hippopotame|hippopotamus,hippo|Nilpferd|hipopótamo
+rhinoceros|rhinocéros|rhinoceros,rhino|Nashorn|rinoceronte
+squirrel|écureuil|squirrel|Eichhörnchen|ardilla
+hamster|hamster|hamster|Hamster|hámster
+guinea pig|cochon d'Inde|guinea pig|Meerschweinchen|cobaya
+bat|chauve-souris|bat|Fledermaus|murciélago
+whale|baleine|whale|Wal|ballena
+orca|orque|orca,killer whale|Orca|orca
+turtle|tortue|turtle|Schildkröte|tortuga
+snake|serpent|snake|Schlange|serpiente
+lizard|lézard|lizard|Eidechse|lagarto
+frog|grenouille|frog|Frosch|rana
+snail|escargot|snail|Schnecke|caracol
+ladybug|coccinelle|ladybug,ladybird|Marienkäfer|mariquita
+dragonfly|libellule|dragonfly|Libelle|libélula
+octopus|pieuvre,poulpe|octopus|Krake,Oktopus|pulpo
+starfish|étoile de mer|starfish|Seestern|estrella de mar
+goldfish|poisson rouge|goldfish|Goldfisch|pez dorado
+aquarium|aquarium|aquarium|Aquarium|acuario
+parrot|perroquet|parrot|Papagei|loro
+owl|hibou,chouette|owl|Eule|búho,lechuza
+eagle|aigle|eagle|Adler|águila
+swan|cygne|swan|Schwan|cisne
+goose|oie|goose,geese|Gans,Gänse|ganso
+chicken|poule|chicken,hen|Huhn,Henne|gallina
+rooster|coq|rooster,cockerel|Hahn|gallo
+chick|poussin|chick|Küken|pollito
+turkey|dinde,dindon|turkey|Truthahn|pavo
+pigeon|pigeon|pigeon|Taube|paloma
+seagull|mouette,goéland|seagull|Möwe|gaviota
+peacock|paon|peacock|Pfau|pavo real
+crow|corbeau,corneille|crow,raven|Krähe,Rabe|cuervo
+sparrow|moineau|sparrow|Spatz|gorrión
+robin|rouge-gorge|robin|Rotkehlchen|petirrojo
+bird nest|nid|bird nest|Vogelnest|nido
+herd of cows|troupeau|herd|Herde|rebaño
+## Instruments de musique
+violin|violon|violin|Geige,Violine|violín
+trumpet|trompette|trumpet|Trompete|trompeta
+flute|flûte|flute|Flöte|flauta
+clarinet|clarinette|clarinet|Klarinette|clarinete
+harmonica|harmonica|harmonica|Mundharmonika|armónica
+drum kit|batterie|drum kit,drums|Schlagzeug|batería
+ukulele|ukulélé|ukulele|Ukulele|ukelele
+church organ|orgue|organ|Orgel|órgano
+synthesizer|synthétiseur|synthesizer|Synthesizer|sintetizador
+sheet music|partition|sheet music|Notenblatt|partitura
+headphones|casque audio,écouteurs|headphones,earphones|Kopfhörer|auriculares
+vinyl record|disque vinyle|vinyl record|Schallplatte|disco de vinilo
+orchestra|orchestre|orchestra|Orchester|orquesta
+## Maison et objets
+umbrella|parapluie|umbrella|Regenschirm|paraguas
+beach umbrella|parasol|beach umbrella,parasol|Sonnenschirm|sombrilla
+lamp|lampe|lamp|Lampe|lámpara
+candle|bougie|candle|Kerze|vela
+sofa|canapé|sofa,couch|Sofa|sofá
+armchair|fauteuil|armchair|Sessel|sillón
+desk|bureau de travail|desk|Schreibtisch|escritorio
+shelf|étagère|shelf|Regal|estantería
+fireplace|cheminée|fireplace|Kamin|chimenea
+pillow|oreiller,coussin|pillow,cushion|Kissen|almohada
+blanket|couverture|blanket|Decke|manta
+kitchen|cuisine,cuisine équipée|kitchen|Küche|cocina
+bathroom|salle de bain|bathroom|Badezimmer|cuarto de baño
+bathtub|baignoire|bathtub|Badewanne|bañera
+shower|douche|shower|Dusche|ducha
+toilet|toilettes,WC|toilet|Toilette|inodoro
+sink|évier,lavabo|sink|Waschbecken|lavabo
+bedroom|chambre à coucher|bedroom|Schlafzimmer|dormitorio
+living room|salon|living room|Wohnzimmer|sala de estar
+cellar|cave|cellar,basement|Keller|sótano
+refrigerator|réfrigérateur,frigo|refrigerator,fridge|Kühlschrank|frigorífico
+washing machine|machine à laver,lave-linge|washing machine|Waschmaschine|lavadora
+coffee machine|machine à café,cafetière|coffee machine|Kaffeemaschine|cafetera
+frying pan|poêle|frying pan|Pfanne|sartén
+wine glass|verre à vin|wine glass|Weinglas|copa de vino
+key|clé,clef|key|Schlüssel|llave
+padlock|cadenas|padlock|Vorhängeschloss|candado
+money|argent,billets de banque|money,banknotes|Geld|dinero
+coins|pièces de monnaie|coins|Münzen|monedas
+credit card|carte bancaire|credit card|Kreditkarte|tarjeta de crédito
+wallet|portefeuille|wallet|Geldbörse|cartera
+receipt|ticket de caisse,reçu|receipt|Kassenbon|recibo
+backpack|sac à dos|backpack|Rucksack|mochila
+wristwatch|montre|wristwatch|Armbanduhr|reloj de pulsera
+alarm clock|réveil|alarm clock|Wecker|despertador
+ring|bague|ring|Ring|anillo
+earrings|boucles d'oreilles|earrings|Ohrringe|pendientes
+toolbox|boîte à outils|toolbox,tools|Werkzeugkasten|caja de herramientas
+drill|perceuse|drill|Bohrmaschine|taladro
+saw|scie|saw|Säge|sierra
+scissors|ciseaux|scissors|Schere|tijeras
+pen|stylo|pen|Kugelschreiber|bolígrafo
+notebook|cahier,carnet|notebook|Notizbuch|cuaderno
+newspaper|journal|newspaper|Zeitung|periódico
+cardboard box|carton|cardboard box|Karton|caja de cartón
+gift box|cadeau,paquet cadeau|gift box,present|Geschenk|regalo
+balloon|ballon de baudruche|balloon|Luftballon|globo
+doll|poupée|doll|Puppe|muñeca
+teddy bear|ours en peluche|teddy bear|Teddybär|oso de peluche
+lego bricks|briques de construction|building bricks|Bausteine|bloques de construcción
+puzzle|puzzle|puzzle,jigsaw|Puzzle|rompecabezas
+board game|jeu de société|board game|Brettspiel|juego de mesa
+playing cards|cartes à jouer|playing cards|Spielkarten|naipes
+chess|échecs,échiquier|chess|Schach|ajedrez
+stroller|poussette|stroller,pram|Kinderwagen|cochecito
+cradle|berceau|cradle,crib|Wiege|cuna
+baby bottle|biberon|baby bottle|Babyflasche|biberón
+wheelchair|fauteuil roulant|wheelchair|Rollstuhl|silla de ruedas
+crutches|béquilles|crutches|Krücken|muletas
+medicine|médicament,pilules|medicine,pills|Medikamente,Tabletten|medicina,pastillas
+trash can|poubelle|trash can,bin|Mülleimer|cubo de basura
+## Appareils et informatique
+television|télévision,téléviseur|television,TV|Fernseher|televisión
+laptop|ordinateur portable|laptop|Laptop|portátil
+computer keyboard|clavier d'ordinateur|computer keyboard|Tastatur|teclado
+computer mouse|souris d'ordinateur|computer mouse|Computermaus|ratón de ordenador
+printer|imprimante|printer|Drucker|impresora
+tablet computer|tablette|tablet|Tablet|tableta
+game console|console de jeux,manette|game console,game controller|Spielkonsole|videoconsola
+video game|jeu vidéo|video game|Videospiel|videojuego
+electronic circuit board|carte électronique|circuit board|Platine|placa de circuito
+cables|câbles|cables|Kabel|cables
+radio|radio|radio|Radio|radio
+smartwatch|montre connectée|smartwatch|Smartwatch|reloj inteligente
+QR code|code QR|QR code|QR-Code|código QR
+barcode|code-barres|barcode|Strichcode|código de barras
+screenshot of a conversation|capture d'écran|screenshot|Bildschirmfoto|captura de pantalla
+diagram|schéma,diagramme|diagram|Diagramm|diagrama
+graph|graphique|graph,chart|Grafik|gráfico
+logo|logo|logo|Logo|logotipo
+poster|affiche|poster|Plakat|cartel
+passport|passeport|passport|Reisepass|pasaporte
+handwriting|écriture manuscrite|handwriting|Handschrift|escritura a mano
+whiteboard|tableau blanc|whiteboard|Whiteboard|pizarra blanca
+## Véhicules et transports
+truck|camion|truck,lorry|Lastwagen|camión
+bus|bus,autobus,autocar|bus,coach|Bus|autobús
+van|camionnette,fourgon|van|Lieferwagen|furgoneta
+police car|voiture de police|police car|Polizeiauto|coche de policía
+ambulance|ambulance|ambulance|Krankenwagen|ambulancia
+fire truck|camion de pompiers|fire truck,fire engine|Feuerwehrauto|camión de bomberos
+sports car|voiture de sport|sports car|Sportwagen|coche deportivo
+vintage car|voiture ancienne|vintage car|Oldtimer|coche antiguo
+racing car|voiture de course|racing car|Rennwagen|coche de carreras
+camper van|camping-car|camper van,motorhome|Wohnmobil|autocaravana
+excavator|pelleteuse|excavator|Bagger|excavadora
+kick scooter|trottinette|kick scooter|Tretroller|patinete
+helicopter|hélicoptère|helicopter|Hubschrauber|helicóptero
+fighter jet|avion de chasse|fighter jet|Kampfjet|avión de combate
+airplane wing|aile d'avion|airplane wing|Flugzeugflügel|ala de avión
+hot air balloon|montgolfière|hot air balloon|Heißluftballon|globo aerostático
+rocket|fusée|rocket|Rakete|cohete
+cruise ship|paquebot,bateau de croisière|cruise ship|Kreuzfahrtschiff|crucero
+tramway|tramway,tram|tram,streetcar|Straßenbahn|tranvía
+subway|métro|subway|U-Bahn|metro
+cable car|téléphérique,télécabine|cable car|Seilbahn|teleférico
+license plate|plaque d'immatriculation|license plate,number plate|Nummernschild|matrícula
+car dashboard|tableau de bord|dashboard|Armaturenbrett|salpicadero
+car wheel|roue,pneu|wheel,tire|Rad,Reifen|rueda,neumático
+engine|moteur|engine|Motor|motor
+traffic jam|embouteillage|traffic jam|Stau|atasco
+traffic light|feu de circulation|traffic light|Ampel|semáforo
+road sign|panneau routier|road sign|Verkehrsschild|señal de tráfico
+gas station|station-service|gas station|Tankstelle|gasolinera
+charging station|borne de recharge|charging station|Ladestation|estación de carga
+parking lot|parking|parking lot,car park|Parkplatz|aparcamiento
+## Lieux
+palace|palais|palace|Palast|palacio
+tower|tour|tower|Turm|torre
+Eiffel Tower|tour Eiffel|Eiffel Tower|Eiffelturm|torre Eiffel
+skyscraper|gratte-ciel|skyscraper|Wolkenkratzer|rascacielos
+ruins|ruines|ruins|Ruinen|ruinas
+pyramid|pyramide|pyramid|Pyramide|pirámide
+mosque|mosquée|mosque|Moschee|mezquita
+Buddhist temple|temple bouddhiste|Buddhist temple|buddhistischer Tempel|templo budista
+cemetery|cimetière|cemetery|Friedhof|cementerio
+lighthouse|phare|lighthouse|Leuchtturm|faro
+windmill|moulin à vent|windmill|Windmühle|molino de viento
+solar panels|panneaux solaires|solar panels|Solaranlage|paneles solares
+school|école|school|Schule|escuela
+library|bibliothèque|library|Bibliothek|biblioteca
+supermarket|supermarché|supermarket|Supermarkt|supermercado
+shopping mall|centre commercial|shopping mall|Einkaufszentrum|centro comercial
+market|marché|market|Markt|mercado
+bakery|boulangerie|bakery|Bäckerei|panadería
+cafe terrace|terrasse de café|cafe terrace|Café-Terrasse|terraza
+hotel room|chambre d'hôtel|hotel room|Hotelzimmer|habitación de hotel
+train station|gare|train station|Bahnhof|estación de tren
+airport|aéroport|airport|Flughafen|aeropuerto
+construction site|chantier|construction site|Baustelle|obra
+workshop|atelier|workshop|Werkstatt|taller
+village|village|village|Dorf|pueblo
+village square|place du village|village square|Dorfplatz|plaza del pueblo
+amusement park|parc d'attractions,fête foraine|amusement park,funfair|Freizeitpark|parque de atracciones
+ferris wheel|grande roue|ferris wheel|Riesenrad|noria
+roller coaster|montagnes russes|roller coaster|Achterbahn|montaña rusa
+stadium|stade|stadium|Stadion|estadio
+swimming pool|piscine|swimming pool|Schwimmbad|piscina
+cinema|cinéma|cinema,movie theater|Kino|cine
+nightclub|boîte de nuit|nightclub|Nachtclub|discoteca
+elevator|ascenseur|elevator,lift|Aufzug|ascensor
+escalator|escalier roulant|escalator|Rolltreppe|escalera mecánica
+hallway|couloir|hallway,corridor|Flur|pasillo
+tunnel|tunnel|tunnel|Tunnel|túnel
+staircase|escalier|staircase,stairs|Treppe|escalera
+swing|balançoire|swing|Schaukel|columpio
+## Nature et scènes
+desert|désert|desert|Wüste|desierto
+sand dunes|dunes|sand dunes|Dünen|dunas
+waves|vagues|waves|Wellen|olas
+coral reef|récif corallien|coral reef|Korallenriff|arrecife de coral
+underwater|sous l'eau,plongée|underwater,scuba diving|unter Wasser,Tauchen|bajo el agua,buceo
+field|champ|field|Feld|campo
+wheat field|champ de blé|wheat field|Weizenfeld|campo de trigo
+sunflower|tournesol|sunflower|Sonnenblume|girasol
+lavender field|champ de lavande|lavender field|Lavendelfeld|campo de lavanda
+vineyard|vigne,vignoble|vineyard|Weinberg|viñedo
+orchard|verger|orchard|Obstgarten|huerto
+vegetable garden|potager|vegetable garden|Gemüsegarten|huerta
+cherry blossom|cerisier en fleurs|cherry blossom|Kirschblüte|cerezo en flor
+autumn leaves|feuilles d'automne,automne|autumn leaves,autumn,fall|Herbstlaub,Herbst|hojas de otoño,otoño
+spring|printemps|springtime|Frühling|primavera
+summer|été|summer|Sommer|verano
+grass|herbe|grass|Gras|hierba
+flower pot|pot de fleurs|flower pot|Blumentopf|maceta
+wildflowers|fleurs sauvages|wildflowers|Wildblumen|flores silvestres
+rose flower|rose|rose|Rose|rosa
+tulip|tulipe|tulip|Tulpe|tulipán
+rainbow|arc-en-ciel|rainbow|Regenbogen|arcoíris
+lightning|éclair,foudre|lightning|Blitz|relámpago,rayo
+thunderstorm|orage|thunderstorm|Gewitter|tormenta
+tornado|tornade|tornado|Tornado|tornado
+flood|inondation|flood|Überschwemmung|inundación
+rain|pluie|rain|Regen|lluvia
+fog|brouillard,brume|fog,mist|Nebel|niebla
+clouds|nuages|clouds|Wolken|nubes
+full moon|pleine lune,lune|full moon,moon|Vollmond,Mond|luna llena,luna
+starry sky|ciel étoilé,étoiles|starry sky,stars|Sternenhimmel|cielo estrellado
+northern lights|aurore boréale|northern lights|Polarlicht|aurora boreal
+solar eclipse|éclipse|eclipse|Sonnenfinsternis|eclipse
+sunrise|lever de soleil|sunrise|Sonnenaufgang|amanecer
+reflection in water|reflet|reflection|Spiegelung|reflejo
+shadow|ombre|shadow|Schatten|sombra
+snowman|bonhomme de neige|snowman|Schneemann|muñeco de nieve
+campfire|feu de camp|campfire|Lagerfeuer|hoguera
+wildfire|incendie,feu de forêt|wildfire,fire|Waldbrand|incendio
+smoke|fumée|smoke|Rauch|humo
+aerial view|vue aérienne|aerial view|Luftaufnahme|vista aérea
+city at night|ville la nuit|city at night|Stadt bei Nacht|ciudad de noche
+## Personnes, vie quotidienne et sports
+baby|bébé|baby|Baby|bebé
+teenager|adolescent|teenager|Jugendliche|adolescente
+elderly person|personne âgée|elderly person|ältere Person|persona mayor
+woman|femme|woman,women|Frau,Frauen|mujer
+man|homme|man,men|Mann,Männer|hombre
+group photo|photo de groupe|group photo|Gruppenfoto|foto de grupo
+selfie|selfie|selfie|Selfie|selfie
+crowd|foule|crowd|Menschenmenge|multitud
+pregnant woman|femme enceinte|pregnant woman|schwangere Frau|mujer embarazada
+hands|mains|hands|Hände|manos
+feet|pieds|feet|Füße|pies
+smile|sourire|smile|Lächeln|sonrisa
+sleeping person|personne qui dort|sleeping|schlafend|durmiendo
+tattoo|tatouage|tattoo|Tattoo|tatuaje
+hairstyle|coiffure,coupe de cheveux|hairstyle|Frisur|peinado
+hat|chapeau|hat|Hut|sombrero
+shoes|chaussures|shoes|Schuhe|zapatos
+sneakers|baskets|sneakers,trainers|Turnschuhe|zapatillas
+boots|bottes|boots|Stiefel|botas
+tie|cravate|tie|Krawatte|corbata
+trousers|pantalon|trousers,pants|Hose|pantalón
+swimsuit|maillot de bain|swimsuit,bikini|Badeanzug,Bikini|bañador,bikini
+scarf|écharpe,foulard|scarf|Schal|bufanda
+gloves|gants|gloves|Handschuhe|guantes
+costume|déguisement|costume|Kostüm,Verkleidung|disfraz
+carnival|carnaval|carnival|Karneval|carnaval
+face mask|masque chirurgical|face mask|Atemschutzmaske|mascarilla
+doctor|médecin|doctor|Arzt|médico
+teacher|professeur|teacher|Lehrer|profesor
+firefighter|pompier|firefighter|Feuerwehrmann|bombero
+cook|cuisinier|cook,chef|Koch|cocinero
+astronaut|astronaute|astronaut|Astronaut|astronauta
+Christmas tree|sapin de Noël|Christmas tree|Weihnachtsbaum|árbol de Navidad
+Christmas|Noël|Christmas|Weihnachten|Navidad
+Santa Claus|père Noël|Santa Claus|Weihnachtsmann|Papá Noel
+Halloween pumpkin|Halloween,citrouille|Halloween,pumpkin|Halloween,Kürbis|Halloween,calabaza
+Easter eggs|œufs de Pâques,Pâques|Easter eggs,Easter|Ostereier,Ostern|huevos de Pascua,Pascua
+birthday cake|gâteau d'anniversaire|birthday cake|Geburtstagstorte|tarta de cumpleaños
+graduation|remise de diplôme|graduation|Abschlussfeier|graduación
+picnic|pique-nique|picnic|Picknick|picnic
+dancing|danse|dancing,dance|Tanz,tanzen|baile
+reading a book|lecture d'un livre|reading a book|Buch lesen|leyendo un libro
+cooking|faire la cuisine|cooking|Kochen|cocinando
+fishing|pêche|fishing|Angeln|pesca
+gardening|jardinage|gardening|Gartenarbeit|jardinería
+skiing|ski|skiing|Skifahren|esquí
+snowboarding|snowboard|snowboarding|Snowboarden|snowboard
+sledding|luge|sledding,sled|Schlitten|trineo
+ice skating|patinage,patin à glace|ice skating|Schlittschuhlaufen|patinaje sobre hielo
+surfing|surf|surfing|Surfen|surf
+climbing|escalade|climbing|Klettern|escalada
+running|course à pied|running,jogging|Laufen,Joggen|correr
+marathon|marathon|marathon|Marathon|maratón
+yoga|yoga|yoga|Yoga|yoga
+boxing|boxe|boxing|Boxen|boxeo
+martial arts|arts martiaux,judo,karaté|martial arts,judo,karate|Kampfsport,Judo,Karate|artes marciales,judo,kárate
+basketball|basket,basketball|basketball|Basketball|baloncesto
+volleyball|volley,volleyball|volleyball|Volleyball|voleibol
+rugby|rugby|rugby|Rugby|rugby
+golf|golf|golf|Golf|golf
+horse riding|équitation|horse riding|Reiten|equitación
+cycling race|course cycliste|cycling race|Radrennen|carrera ciclista
+paragliding|parapente|paragliding|Gleitschirmfliegen|parapente
+parachute|parachute|parachute,skydiving|Fallschirm|paracaídas
+bowling|bowling|bowling|Bowling|bolos
+pétanque|pétanque|petanque|Boule|petanca
+billiards|billard|billiards,pool table|Billard|billar
+trophy|trophée,coupe,coupe du monde|trophy|Pokal|trofeo
+medal|médaille|medal|Medaille|medalla
+## Nourriture et boissons
+baguette|baguette|baguette|Baguette|baguette
+croissant|croissant|croissant|Croissant|cruasán
+sandwich|sandwich|sandwich|belegtes Brot|bocadillo
+hamburger|hamburger,burger|hamburger,burger|Hamburger|hamburguesa
+hot dog|hot-dog|hot dog|Hotdog|perrito caliente
+french fries|frites|french fries,fries|Pommes frites|patatas fritas
+pasta|pâtes|pasta|Nudeln|pasta
+rice|riz|rice|Reis|arroz
+grilled meat|viande grillée,steak|steak,grilled meat|Steak,Grillfleisch|carne a la parrilla,filete
+roast chicken|poulet rôti|roast chicken|Brathähnchen|pollo asado
+sausage|saucisse|sausage|Wurst|salchicha
+fried egg|œuf au plat|fried egg|Spiegelei|huevo frito
+omelette|omelette|omelette|Omelett|tortilla
+vegetables|légumes|vegetables|Gemüse|verduras
+tomato|tomate|tomato,tomatoes|Tomate|tomate
+potato|pomme de terre|potato,potatoes|Kartoffel|patata
+carrot|carotte|carrot|Karotte|zanahoria
+mushroom|champignon|mushroom|Pilz|seta
+cherry|cerise|cherry,cherries|Kirsche|cereza
+grapes|raisin|grapes|Weintrauben|uvas
+orange fruit|orange fruit|orange fruit|Orange|naranja
+watermelon|pastèque|watermelon|Wassermelone|sandía
+pineapple|ananas|pineapple|Ananas|piña
+crepes|crêpes|crepes,pancakes|Pfannkuchen|crepes
+cookies|biscuits,cookies|cookies,biscuits|Kekse|galletas
+breakfast|petit-déjeuner|breakfast|Frühstück|desayuno
+red wine|vin rouge,vin|red wine,wine|Rotwein,Wein|vino tinto,vino
+champagne|champagne|champagne|Champagner,Sekt|champán
+tea|thé|tea|Tee|té
+cocktail|cocktail|cocktail|Cocktail|cóctel
+menu of a restaurant|carte de restaurant,menu|menu|Speisekarte|menú
+recipe|recette de cuisine|recipe|Rezept|receta
